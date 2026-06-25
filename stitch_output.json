@@ -1,0 +1,16 @@
+{
+  "projectId": "10770196750479191050",
+  "projectName": "BoardForge",
+  "competitor": "Miro",
+  "colors": {
+    "background": "#0F172A",
+    "surface": "#1E293B",
+    "brandAccent": "#f59e0b",
+    "secondaryAccent": "#8b5cf6"
+  },
+  "typography": {
+    "ui": "DM Sans",
+    "mono": "IBM Plex Mono"
+  },
+  "source": "stitch_api_live"
+}

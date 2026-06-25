@@ -1,0 +1,36 @@
+# BoardForge — Görev Listesi
+
+## Stage 1: Venture & Feasibility ✅
+- [x] Miro rakip analizi
+- [x] EVOLUTION_STRATEGY.md (3 mutasyon)
+- [x] Valuator VALIDATION_PASSED
+
+## Stage 2: Architect ✅
+- [x] Mimari blueprint (ARCHITECTURE.md)
+- [x] NestJS + Prisma + PostgreSQL + Next.js stack
+
+## Stage 3: Core Development ✅
+- [x] Auth (login @HttpCode(200), register 201)
+- [x] Triage module (öğe çakışma inbox)
+- [x] Cycle-analytics module (formula heatmap)
+- [x] Dependencies module (view blast radius)
+- [x] Boards, issues, sprints, ceremonies, settings
+- [x] Idempotent Turkish seed data
+
+## Stage 4: UI/UX ✅
+- [x] Stitch API design system (project 6684652286052432788)
+- [x] Pearl & Amber glassmorphism theme
+- [x] WCAG AA contrast on buttons
+- [x] Loading/empty/error states
+
+## Stage 5: QA ✅
+- [x] Backend `npm run build` — PASS
+- [x] Frontend `npm run build` — PASS
+- [x] CORS wildcard configured
+- [x] Port consistency (5110/4110)
+
+## Stage 6: Deployment
+- [x] CI workflow configured
+- [ ] Railway backend provision
+- [ ] Vercel frontend provision
+- [x] DEPLOYMENT.md, PRD.md, ROADMAP.md

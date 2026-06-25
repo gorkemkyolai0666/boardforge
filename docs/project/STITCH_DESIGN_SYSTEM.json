@@ -1,0 +1,1015 @@
+{
+  "id": 3,
+  "jsonrpc": "2.0",
+  "result": {
+    "content": [
+      {
+        "text": "{\"projectId\":\"10770196750479191050\",\"sessionId\":\"14911033295670936139\",\"outputComponents\":[{\"designSystem\":{\"name\":\"assets/c2349dbb3e614b50ac8c972f26c806bb\",\"designSystem\":{\"displayName\":\"BoardForge\",\"styleGuidelines\":\"## Brand & Style\\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\\n\\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \\\"Deep Navy\\\" foundation with \\\"Slate\\\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\\n\\n## Layout & Spacing\\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\\n\\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\\n- **Responsive Behavior:** \\n    - **Desktop:** 12-columns, 32px margins.\\n    - **Tablet:** 8-columns, 24px margins.\\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \\\"hamburger\\\" drawer.\\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\\n\\n## Elevation & Depth\\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\\n\\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \\\"muddy\\\" appearance.\\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\\n\\n## Components\\nConsistent implementation of these components ensures a unified professional experience:\\n\\n- **Buttons:** \\n  - *Primary:* Electric Amber background, black text for high contrast. \\n  - *Ghost:* Transparent with 1px Slate border and white text.\\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \\\"status report\\\" feel.\\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \\\"drop shadow\\\" only when being moved.\\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#f59e0b\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#19120a\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#382f25\",\"inverse_primary\":\"#855300\",\"inverse_surface\":\"#f0e0d1\",\"on_background\":\"#f0e0d1\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#472a00\",\"on_primary_container\":\"#613b00\",\"on_primary_fixed\":\"#2a1700\",\"on_primary_fixed_variant\":\"#653e00\",\"on_secondary\":\"#3c0091\",\"on_secondary_container\":\"#c4abff\",\"on_secondary_fixed\":\"#23005c\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_surface\":\"#f0e0d1\",\"on_surface_variant\":\"#d8c3ad\",\"on_tertiary\":\"#00344a\",\"on_tertiary_container\":\"#004966\",\"on_tertiary_fixed\":\"#001e2d\",\"on_tertiary_fixed_variant\":\"#004c6a\",\"outline\":\"#a08e7a\",\"outline_variant\":\"#534434\",\"primary\":\"#ffc174\",\"primary_container\":\"#f59e0b\",\"primary_fixed\":\"#ffddb8\",\"primary_fixed_dim\":\"#ffb95f\",\"secondary\":\"#d0bcff\",\"secondary_container\":\"#571bc1\",\"secondary_fixed\":\"#e9ddff\",\"secondary_fixed_dim\":\"#d0bcff\",\"surface\":\"#19120a\",\"surface_bright\":\"#41382e\",\"surface_container\":\"#261e15\",\"surface_container_high\":\"#31281f\",\"surface_container_highest\":\"#3c3329\",\"surface_container_low\":\"#221a12\",\"surface_container_lowest\":\"#140d06\",\"surface_dim\":\"#19120a\",\"surface_tint\":\"#ffb95f\",\"surface_variant\":\"#3c3329\",\"tertiary\":\"#8fd5ff\",\"tertiary_container\":\"#1abdff\",\"tertiary_fixed\":\"#c5e7ff\",\"tertiary_fixed_dim\":\"#7fd0ff\"},\"designMd\":\"---\\nname: BoardForge\\ncolors:\\n  surface: '#19120a'\\n  surface-dim: '#19120a'\\n  surface-bright: '#41382e'\\n  surface-container-lowest: '#140d06'\\n  surface-container-low: '#221a12'\\n  surface-container: '#261e15'\\n  surface-container-high: '#31281f'\\n  surface-container-highest: '#3c3329'\\n  on-surface: '#f0e0d1'\\n  on-surface-variant: '#d8c3ad'\\n  inverse-surface: '#f0e0d1'\\n  inverse-on-surface: '#382f25'\\n  outline: '#a08e7a'\\n  outline-variant: '#534434'\\n  surface-tint: '#ffb95f'\\n  primary: '#ffc174'\\n  on-primary: '#472a00'\\n  primary-container: '#f59e0b'\\n  on-primary-container: '#613b00'\\n  inverse-primary: '#855300'\\n  secondary: '#d0bcff'\\n  on-secondary: '#3c0091'\\n  secondary-container: '#571bc1'\\n  on-secondary-container: '#c4abff'\\n  tertiary: '#8fd5ff'\\n  on-tertiary: '#00344a'\\n  tertiary-container: '#1abdff'\\n  on-tertiary-container: '#004966'\\n  error: '#ffb4ab'\\n  on-error: '#690005'\\n  error-container: '#93000a'\\n  on-error-container: '#ffdad6'\\n  primary-fixed: '#ffddb8'\\n  primary-fixed-dim: '#ffb95f'\\n  on-primary-fixed: '#2a1700'\\n  on-primary-fixed-variant: '#653e00'\\n  secondary-fixed: '#e9ddff'\\n  secondary-fixed-dim: '#d0bcff'\\n  on-secondary-fixed: '#23005c'\\n  on-secondary-fixed-variant: '#5516be'\\n  tertiary-fixed: '#c5e7ff'\\n  tertiary-fixed-dim: '#7fd0ff'\\n  on-tertiary-fixed: '#001e2d'\\n  on-tertiary-fixed-variant: '#004c6a'\\n  background: '#19120a'\\n  on-background: '#f0e0d1'\\n  surface-variant: '#3c3329'\\ntypography:\\n  headline-xl:\\n    fontFamily: DM Sans\\n    fontSize: 40px\\n    fontWeight: '700'\\n    lineHeight: 48px\\n    letterSpacing: -0.02em\\n  headline-lg:\\n    fontFamily: DM Sans\\n    fontSize: 32px\\n    fontWeight: '700'\\n    lineHeight: 40px\\n    letterSpacing: -0.01em\\n  headline-lg-mobile:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '700'\\n    lineHeight: 32px\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 20px\\n    fontWeight: '600'\\n    lineHeight: 28px\\n  body-lg:\\n    fontFamily: DM Sans\\n    fontSize: 18px\\n    fontWeight: '400'\\n    lineHeight: 28px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 16px\\n    fontWeight: '400'\\n    lineHeight: 24px\\n  label-mono:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 14px\\n    fontWeight: '500'\\n    lineHeight: 20px\\n    letterSpacing: 0.02em\\n  caption-mono:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 12px\\n    fontWeight: '400'\\n    lineHeight: 16px\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  base: 4px\\n  p-6: 24px\\n  gutter: 24px\\n  margin: 32px\\n  container-max: 1440px\\n---\\n\\n## Brand & Style\\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\\n\\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \\\"Deep Navy\\\" foundation with \\\"Slate\\\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\\n\\n## Colors\\nThe palette is engineered for visual longevity during extended work sessions. \\n\\n- **Primary (Electric Amber):** Reserved for primary actions, active navigation states, and critical tool focus.\\n- **Secondary (Violet):** Used for secondary collaborative markers, user presence indicators, and advanced logic flows.\\n- **Background (Deep Navy):** A low-light foundation that reduces eye strain and provides a vast sense of \\\"infinite\\\" space.\\n- **Surface (Slate):** Utilized for floating panels, cards, and toolbars, often applied with varying levels of opacity to create hierarchy.\\n- **Functional Colors:** Success (Emerald) and Error (Red) are used sparingly for system feedback and conflict resolution states.\\n\\n## Typography\\nThe typography system prioritizes clarity and technical rigor. \\n\\n**DM Sans** is the workhorse for the UI, providing a friendly yet professional tone for headings and standard interface copy. For technical data, coordinates, and system metrics, **IBM Plex Mono** is employed to give the user a sense of precision and \\\"under-the-hood\\\" control. \\n\\nWhen typesetting in Turkish, ensure the specific characters (ğ, ü, ş, i, ö, ç) maintain consistent x-height with the rest of the string, avoiding any vertical shifts in the line height.\\n\\n## Layout & Spacing\\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\\n\\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\\n- **Responsive Behavior:** \\n    - **Desktop:** 12-columns, 32px margins.\\n    - **Tablet:** 8-columns, 24px margins.\\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \\\"hamburger\\\" drawer.\\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\\n\\n## Elevation & Depth\\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\\n\\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \\\"muddy\\\" appearance.\\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\\n\\n## Shapes\\nThe shape language is modern and approachable without being overly \\\"bubbly.\\\" \\n\\nThe standard radius is **12px (rounded-xl)**, providing a soft outer frame for cards, buttons, and input fields. Technical components, such as sticky note chips or data grid cells, may use the base **4px** or **8px** radius to maintain a sense of structural density. Collision indicators and presence cursors use a combination of circles and sharp-angled tooltips to differentiate \\\"active\\\" system logic from \\\"static\\\" content.\\n\\n## Components\\nConsistent implementation of these components ensures a unified professional experience:\\n\\n- **Buttons:** \\n  - *Primary:* Electric Amber background, black text for high contrast. \\n  - *Ghost:* Transparent with 1px Slate border and white text.\\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \\\"status report\\\" feel.\\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \\\"drop shadow\\\" only when being moved.\\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#f59e0b\",\"overrideSecondaryColor\":\"#8b5cf6\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"28px\"},\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"caption-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"12px\",\"fontWeight\":\"400\",\"lineHeight\":\"16px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"700\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-lg-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"700\",\"lineHeight\":\"32px\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"20px\",\"fontWeight\":\"600\",\"lineHeight\":\"28px\"},\"headline-xl\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"40px\",\"fontWeight\":\"700\",\"lineHeight\":\"48px\",\"letterSpacing\":\"-0.02em\"},\"label-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"500\",\"lineHeight\":\"20px\",\"letterSpacing\":\"0.02em\"}},\"spacing\":{\"base\":\"4px\",\"container-max\":\"1440px\",\"gutter\":\"24px\",\"margin\":\"32px\",\"p-6\":\"24px\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}},{\"design\":{\"screens\":[{\"screenshot\":{\"name\":\"projects/10770196750479191050/files/6af6283989d94c228124d4ea29b37041\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLuqxMBZBk-5JVKPQxrkA-sbDWtCKnJ-VbUFP-h7HodBRM-8inh99PW7gV6qLqCxjw-Ljw6CuV5grblGqG6hPBheLBWdbGeiTerZwcSkivt9y8KE5p2ampTktrxpGOeo_PxRhCAmpfZxdKuk7Et4EuiasIdZGDrH5d2ai7U5Cz2Sdt74XjXsuo0L1X1ZbxCW5eXyZ7f3BUXIY_E-v9UdJOKAvRqeUESa1s7eg52bDrpHzhSL3oGhvC4qsBSd\"},\"htmlCode\":{\"name\":\"projects/10770196750479191050/files/ecaa5b03cb6f4f5ba8e23e80537705b9\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2Q1YjE2N2UwZjdhZDQ4Y2FhYmM5YWYzNjU5MzE2NzM2EgsSBxCX08aC_BwYAZIBJAoKcHJvamVjdF9pZBIWQhQxMDc3MDE5Njc1MDQ3OTE5MTA1MA&filename=&opi=96797242\",\"mimeType\":\"text/html\"},\"id\":\"e85dbcb526b84eea983b220558091982\",\"generatedBy\":\"figaro_agent\",\"width\":\"2560\",\"height\":\"2048\",\"title\":\"BoardForge - Workspace\",\"prompt\":\"PAGE 1 — MAIN WORKSPACE: \\n- Infinite canvas center panel with a dark grid background.\\n- Sticky note inspector drawer (Right Sidebar) in slate glassmorphism.\\n- Left Sidebar with board navigation and a 'Conflict Inbox' (Çatışma Gelen Kutusu) quick-access widget.\\n- Conflict Inbox: List items with overlap severity badges (amber/violet), 'sticky-note collision chips'.\\n- 'Auto-Arrange' (Otomatik Düzenle) suggestion panel with p-6 padding and rounded-xl cards.\\n- Deep navy #0F172A background with Electric Amber #F59E0B accents on buttons and active states.\\n- Turkish UI labels (Çalışma Alanı, Panolar, Ayarlar).\",\"name\":\"projects/10770196750479191050/screens/e85dbcb526b84eea983b220558091982\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#f59e0b\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#19120a\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#382f25\",\"inverse_primary\":\"#855300\",\"inverse_surface\":\"#f0e0d1\",\"on_background\":\"#f0e0d1\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#472a00\",\"on_primary_container\":\"#613b00\",\"on_primary_fixed\":\"#2a1700\",\"on_primary_fixed_variant\":\"#653e00\",\"on_secondary\":\"#3c0091\",\"on_secondary_container\":\"#c4abff\",\"on_secondary_fixed\":\"#23005c\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_surface\":\"#f0e0d1\",\"on_surface_variant\":\"#d8c3ad\",\"on_tertiary\":\"#00344a\",\"on_tertiary_container\":\"#004966\",\"on_tertiary_fixed\":\"#001e2d\",\"on_tertiary_fixed_variant\":\"#004c6a\",\"outline\":\"#a08e7a\",\"outline_variant\":\"#534434\",\"primary\":\"#ffc174\",\"primary_container\":\"#f59e0b\",\"primary_fixed\":\"#ffddb8\",\"primary_fixed_dim\":\"#ffb95f\",\"secondary\":\"#d0bcff\",\"secondary_container\":\"#571bc1\",\"secondary_fixed\":\"#e9ddff\",\"secondary_fixed_dim\":\"#d0bcff\",\"surface\":\"#19120a\",\"surface_bright\":\"#41382e\",\"surface_container\":\"#261e15\",\"surface_container_high\":\"#31281f\",\"surface_container_highest\":\"#3c3329\",\"surface_container_low\":\"#221a12\",\"surface_container_lowest\":\"#140d06\",\"surface_dim\":\"#19120a\",\"surface_tint\":\"#ffb95f\",\"surface_variant\":\"#3c3329\",\"tertiary\":\"#8fd5ff\",\"tertiary_container\":\"#1abdff\",\"tertiary_fixed\":\"#c5e7ff\",\"tertiary_fixed_dim\":\"#7fd0ff\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#f59e0b\",\"overrideSecondaryColor\":\"#8b5cf6\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"28px\"},\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"caption-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"12px\",\"fontWeight\":\"400\",\"lineHeight\":\"16px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"700\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-lg-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"700\",\"lineHeight\":\"32px\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"20px\",\"fontWeight\":\"600\",\"lineHeight\":\"28px\"},\"headline-xl\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"40px\",\"fontWeight\":\"700\",\"lineHeight\":\"48px\",\"letterSpacing\":\"-0.02em\"},\"label-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"500\",\"lineHeight\":\"20px\",\"letterSpacing\":\"0.02em\"}},\"spacing\":{\"base\":\"4px\",\"container-max\":\"1440px\",\"gutter\":\"24px\",\"margin\":\"32px\",\"p-6\":\"24px\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"},\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\",\"screenMetadata\":{\"agentType\":\"PRO_AGENT\",\"status\":\"COMPLETE\"},\"designSystem\":{\"name\":\"assets/c2349dbb3e614b50ac8c972f26c806bb\",\"designSystem\":{\"displayName\":\"BoardForge\",\"styleGuidelines\":\"## Brand & Style\\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\\n\\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \\\"Deep Navy\\\" foundation with \\\"Slate\\\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\\n\\n## Layout & Spacing\\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\\n\\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\\n- **Responsive Behavior:** \\n    - **Desktop:** 12-columns, 32px margins.\\n    - **Tablet:** 8-columns, 24px margins.\\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \\\"hamburger\\\" drawer.\\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\\n\\n## Elevation & Depth\\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\\n\\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \\\"muddy\\\" appearance.\\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\\n\\n## Components\\nConsistent implementation of these components ensures a unified professional experience:\\n\\n- **Buttons:** \\n  - *Primary:* Electric Amber background, black text for high contrast. \\n  - *Ghost:* Transparent with 1px Slate border and white text.\\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \\\"status report\\\" feel.\\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \\\"drop shadow\\\" only when being moved.\\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#f59e0b\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#19120a\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#382f25\",\"inverse_primary\":\"#855300\",\"inverse_surface\":\"#f0e0d1\",\"on_background\":\"#f0e0d1\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#472a00\",\"on_primary_container\":\"#613b00\",\"on_primary_fixed\":\"#2a1700\",\"on_primary_fixed_variant\":\"#653e00\",\"on_secondary\":\"#3c0091\",\"on_secondary_container\":\"#c4abff\",\"on_secondary_fixed\":\"#23005c\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_surface\":\"#f0e0d1\",\"on_surface_variant\":\"#d8c3ad\",\"on_tertiary\":\"#00344a\",\"on_tertiary_container\":\"#004966\",\"on_tertiary_fixed\":\"#001e2d\",\"on_tertiary_fixed_variant\":\"#004c6a\",\"outline\":\"#a08e7a\",\"outline_variant\":\"#534434\",\"primary\":\"#ffc174\",\"primary_container\":\"#f59e0b\",\"primary_fixed\":\"#ffddb8\",\"primary_fixed_dim\":\"#ffb95f\",\"secondary\":\"#d0bcff\",\"secondary_container\":\"#571bc1\",\"secondary_fixed\":\"#e9ddff\",\"secondary_fixed_dim\":\"#d0bcff\",\"surface\":\"#19120a\",\"surface_bright\":\"#41382e\",\"surface_container\":\"#261e15\",\"surface_container_high\":\"#31281f\",\"surface_container_highest\":\"#3c3329\",\"surface_container_low\":\"#221a12\",\"surface_container_lowest\":\"#140d06\",\"surface_dim\":\"#19120a\",\"surface_tint\":\"#ffb95f\",\"surface_variant\":\"#3c3329\",\"tertiary\":\"#8fd5ff\",\"tertiary_container\":\"#1abdff\",\"tertiary_fixed\":\"#c5e7ff\",\"tertiary_fixed_dim\":\"#7fd0ff\"},\"designMd\":\"---\\nname: BoardForge\\ncolors:\\n  surface: '#19120a'\\n  surface-dim: '#19120a'\\n  surface-bright: '#41382e'\\n  surface-container-lowest: '#140d06'\\n  surface-container-low: '#221a12'\\n  surface-container: '#261e15'\\n  surface-container-high: '#31281f'\\n  surface-container-highest: '#3c3329'\\n  on-surface: '#f0e0d1'\\n  on-surface-variant: '#d8c3ad'\\n  inverse-surface: '#f0e0d1'\\n  inverse-on-surface: '#382f25'\\n  outline: '#a08e7a'\\n  outline-variant: '#534434'\\n  surface-tint: '#ffb95f'\\n  primary: '#ffc174'\\n  on-primary: '#472a00'\\n  primary-container: '#f59e0b'\\n  on-primary-container: '#613b00'\\n  inverse-primary: '#855300'\\n  secondary: '#d0bcff'\\n  on-secondary: '#3c0091'\\n  secondary-container: '#571bc1'\\n  on-secondary-container: '#c4abff'\\n  tertiary: '#8fd5ff'\\n  on-tertiary: '#00344a'\\n  tertiary-container: '#1abdff'\\n  on-tertiary-container: '#004966'\\n  error: '#ffb4ab'\\n  on-error: '#690005'\\n  error-container: '#93000a'\\n  on-error-container: '#ffdad6'\\n  primary-fixed: '#ffddb8'\\n  primary-fixed-dim: '#ffb95f'\\n  on-primary-fixed: '#2a1700'\\n  on-primary-fixed-variant: '#653e00'\\n  secondary-fixed: '#e9ddff'\\n  secondary-fixed-dim: '#d0bcff'\\n  on-secondary-fixed: '#23005c'\\n  on-secondary-fixed-variant: '#5516be'\\n  tertiary-fixed: '#c5e7ff'\\n  tertiary-fixed-dim: '#7fd0ff'\\n  on-tertiary-fixed: '#001e2d'\\n  on-tertiary-fixed-variant: '#004c6a'\\n  background: '#19120a'\\n  on-background: '#f0e0d1'\\n  surface-variant: '#3c3329'\\ntypography:\\n  headline-xl:\\n    fontFamily: DM Sans\\n    fontSize: 40px\\n    fontWeight: '700'\\n    lineHeight: 48px\\n    letterSpacing: -0.02em\\n  headline-lg:\\n    fontFamily: DM Sans\\n    fontSize: 32px\\n    fontWeight: '700'\\n    lineHeight: 40px\\n    letterSpacing: -0.01em\\n  headline-lg-mobile:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '700'\\n    lineHeight: 32px\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 20px\\n    fontWeight: '600'\\n    lineHeight: 28px\\n  body-lg:\\n    fontFamily: DM Sans\\n    fontSize: 18px\\n    fontWeight: '400'\\n    lineHeight: 28px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 16px\\n    fontWeight: '400'\\n    lineHeight: 24px\\n  label-mono:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 14px\\n    fontWeight: '500'\\n    lineHeight: 20px\\n    letterSpacing: 0.02em\\n  caption-mono:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 12px\\n    fontWeight: '400'\\n    lineHeight: 16px\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  base: 4px\\n  p-6: 24px\\n  gutter: 24px\\n  margin: 32px\\n  container-max: 1440px\\n---\\n\\n## Brand & Style\\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\\n\\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \\\"Deep Navy\\\" foundation with \\\"Slate\\\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\\n\\n## Colors\\nThe palette is engineered for visual longevity during extended work sessions. \\n\\n- **Primary (Electric Amber):** Reserved for primary actions, active navigation states, and critical tool focus.\\n- **Secondary (Violet):** Used for secondary collaborative markers, user presence indicators, and advanced logic flows.\\n- **Background (Deep Navy):** A low-light foundation that reduces eye strain and provides a vast sense of \\\"infinite\\\" space.\\n- **Surface (Slate):** Utilized for floating panels, cards, and toolbars, often applied with varying levels of opacity to create hierarchy.\\n- **Functional Colors:** Success (Emerald) and Error (Red) are used sparingly for system feedback and conflict resolution states.\\n\\n## Typography\\nThe typography system prioritizes clarity and technical rigor. \\n\\n**DM Sans** is the workhorse for the UI, providing a friendly yet professional tone for headings and standard interface copy. For technical data, coordinates, and system metrics, **IBM Plex Mono** is employed to give the user a sense of precision and \\\"under-the-hood\\\" control. \\n\\nWhen typesetting in Turkish, ensure the specific characters (ğ, ü, ş, i, ö, ç) maintain consistent x-height with the rest of the string, avoiding any vertical shifts in the line height.\\n\\n## Layout & Spacing\\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\\n\\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\\n- **Responsive Behavior:** \\n    - **Desktop:** 12-columns, 32px margins.\\n    - **Tablet:** 8-columns, 24px margins.\\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \\\"hamburger\\\" drawer.\\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\\n\\n## Elevation & Depth\\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\\n\\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \\\"muddy\\\" appearance.\\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\\n\\n## Shapes\\nThe shape language is modern and approachable without being overly \\\"bubbly.\\\" \\n\\nThe standard radius is **12px (rounded-xl)**, providing a soft outer frame for cards, buttons, and input fields. Technical components, such as sticky note chips or data grid cells, may use the base **4px** or **8px** radius to maintain a sense of structural density. Collision indicators and presence cursors use a combination of circles and sharp-angled tooltips to differentiate \\\"active\\\" system logic from \\\"static\\\" content.\\n\\n## Components\\nConsistent implementation of these components ensures a unified professional experience:\\n\\n- **Buttons:** \\n  - *Primary:* Electric Amber background, black text for high contrast. \\n  - *Ghost:* Transparent with 1px Slate border and white text.\\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \\\"status report\\\" feel.\\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \\\"drop shadow\\\" only when being moved.\\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#f59e0b\",\"overrideSecondaryColor\":\"#8b5cf6\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"28px\"},\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"caption-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"12px\",\"fontWeight\":\"400\",\"lineHeight\":\"16px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"700\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-lg-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"700\",\"lineHeight\":\"32px\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"20px\",\"fontWeight\":\"600\",\"lineHeight\":\"28px\"},\"headline-xl\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"40px\",\"fontWeight\":\"700\",\"lineHeight\":\"48px\",\"letterSpacing\":\"-0.02em\"},\"label-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"500\",\"lineHeight\":\"20px\",\"letterSpacing\":\"0.02em\"}},\"spacing\":{\"base\":\"4px\",\"container-max\":\"1440px\",\"gutter\":\"24px\",\"margin\":\"32px\",\"p-6\":\"24px\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}},{\"screenshot\":{\"name\":\"projects/10770196750479191050/files/d14252ac0bc2421e96c8523ce8137e2c\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLszBI-i8dRfdiQmuB8iAYcnlNS0LHhIZWg2iNVg_WJJP5JoJ5-3SwK18e1vJy9_ikN_suI5C8ZeNbueyrMZWz0HKCvIVQsi4HcLYR3lmh98_LbHiDBVhzKVWYELK4nXHMDeP6YENbQ7tTX9RoG_2_clW14QxtRjeVPNj3nOGdSc-h2WgaRxgHqDw9bFlpBg2hQDgIr88oQ5shrtRW9KeoKtCYdzb1E1yrqYTc_86F-E7GU3qk9UiQ9zjw7l\"},\"htmlCode\":{\"name\":\"projects/10770196750479191050/files/4a8f6486f44247d09b45c7610eaacfc1\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzI4Y2JmOWYzNjYwNTQwODc4OTUyNDg2NGZjY2Q5MDE3EgsSBxCX08aC_BwYAZIBJAoKcHJvamVjdF9pZBIWQhQxMDc3MDE5Njc1MDQ3OTE5MTA1MA&filename=&opi=96797242\",\"mimeType\":\"text/html\"},\"id\":\"186ecdca60f64087984df64bb8b090f7\",\"generatedBy\":\"figaro_agent\",\"width\":\"2560\",\"height\":\"2452\",\"title\":\"BoardForge - Metrics Dashboard\",\"prompt\":\"PAGE 2 — METRICS DASHBOARD:\\n- High-density 'Brainstorm Convergence Heatmap' (Beyin Fırtınası Yakınsama Isı Haritası).\\n- Heatmap grid using grid-cols-12 layout with cells colored from amber to violet based on density.\\n- Cluster recovery score (Küme Kurtarma Puanı) charts with IBM Plex Mono data labels.\\n- Monetization tier indicators (Starter/Pro/Enterprise) as premium badges.\\n- Reporting grids with p-6 padding and rounded-xl cards.\\n- Background #0F172A, Surface #1E293B.\\n- Turkish labels (Metrikler, Raporlar, Kullanım).\",\"name\":\"projects/10770196750479191050/screens/186ecdca60f64087984df64bb8b090f7\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#f59e0b\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#19120a\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#382f25\",\"inverse_primary\":\"#855300\",\"inverse_surface\":\"#f0e0d1\",\"on_background\":\"#f0e0d1\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#472a00\",\"on_primary_container\":\"#613b00\",\"on_primary_fixed\":\"#2a1700\",\"on_primary_fixed_variant\":\"#653e00\",\"on_secondary\":\"#3c0091\",\"on_secondary_container\":\"#c4abff\",\"on_secondary_fixed\":\"#23005c\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_surface\":\"#f0e0d1\",\"on_surface_variant\":\"#d8c3ad\",\"on_tertiary\":\"#00344a\",\"on_tertiary_container\":\"#004966\",\"on_tertiary_fixed\":\"#001e2d\",\"on_tertiary_fixed_variant\":\"#004c6a\",\"outline\":\"#a08e7a\",\"outline_variant\":\"#534434\",\"primary\":\"#ffc174\",\"primary_container\":\"#f59e0b\",\"primary_fixed\":\"#ffddb8\",\"primary_fixed_dim\":\"#ffb95f\",\"secondary\":\"#d0bcff\",\"secondary_container\":\"#571bc1\",\"secondary_fixed\":\"#e9ddff\",\"secondary_fixed_dim\":\"#d0bcff\",\"surface\":\"#19120a\",\"surface_bright\":\"#41382e\",\"surface_container\":\"#261e15\",\"surface_container_high\":\"#31281f\",\"surface_container_highest\":\"#3c3329\",\"surface_container_low\":\"#221a12\",\"surface_container_lowest\":\"#140d06\",\"surface_dim\":\"#19120a\",\"surface_tint\":\"#ffb95f\",\"surface_variant\":\"#3c3329\",\"tertiary\":\"#8fd5ff\",\"tertiary_container\":\"#1abdff\",\"tertiary_fixed\":\"#c5e7ff\",\"tertiary_fixed_dim\":\"#7fd0ff\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#f59e0b\",\"overrideSecondaryColor\":\"#8b5cf6\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"28px\"},\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"caption-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"12px\",\"fontWeight\":\"400\",\"lineHeight\":\"16px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"700\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-lg-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"700\",\"lineHeight\":\"32px\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"20px\",\"fontWeight\":\"600\",\"lineHeight\":\"28px\"},\"headline-xl\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"40px\",\"fontWeight\":\"700\",\"lineHeight\":\"48px\",\"letterSpacing\":\"-0.02em\"},\"label-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"500\",\"lineHeight\":\"20px\",\"letterSpacing\":\"0.02em\"}},\"spacing\":{\"base\":\"4px\",\"container-max\":\"1440px\",\"gutter\":\"24px\",\"margin\":\"32px\",\"p-6\":\"24px\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"},\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\",\"screenMetadata\":{\"agentType\":\"PRO_AGENT\",\"status\":\"COMPLETE\"},\"designSystem\":{\"name\":\"assets/c2349dbb3e614b50ac8c972f26c806bb\",\"designSystem\":{\"displayName\":\"BoardForge\",\"styleGuidelines\":\"## Brand & Style\\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\\n\\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \\\"Deep Navy\\\" foundation with \\\"Slate\\\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\\n\\n## Layout & Spacing\\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\\n\\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\\n- **Responsive Behavior:** \\n    - **Desktop:** 12-columns, 32px margins.\\n    - **Tablet:** 8-columns, 24px margins.\\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \\\"hamburger\\\" drawer.\\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\\n\\n## Elevation & Depth\\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\\n\\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \\\"muddy\\\" appearance.\\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\\n\\n## Components\\nConsistent implementation of these components ensures a unified professional experience:\\n\\n- **Buttons:** \\n  - *Primary:* Electric Amber background, black text for high contrast. \\n  - *Ghost:* Transparent with 1px Slate border and white text.\\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \\\"status report\\\" feel.\\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \\\"drop shadow\\\" only when being moved.\\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#f59e0b\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#19120a\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#382f25\",\"inverse_primary\":\"#855300\",\"inverse_surface\":\"#f0e0d1\",\"on_background\":\"#f0e0d1\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#472a00\",\"on_primary_container\":\"#613b00\",\"on_primary_fixed\":\"#2a1700\",\"on_primary_fixed_variant\":\"#653e00\",\"on_secondary\":\"#3c0091\",\"on_secondary_container\":\"#c4abff\",\"on_secondary_fixed\":\"#23005c\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_surface\":\"#f0e0d1\",\"on_surface_variant\":\"#d8c3ad\",\"on_tertiary\":\"#00344a\",\"on_tertiary_container\":\"#004966\",\"on_tertiary_fixed\":\"#001e2d\",\"on_tertiary_fixed_variant\":\"#004c6a\",\"outline\":\"#a08e7a\",\"outline_variant\":\"#534434\",\"primary\":\"#ffc174\",\"primary_container\":\"#f59e0b\",\"primary_fixed\":\"#ffddb8\",\"primary_fixed_dim\":\"#ffb95f\",\"secondary\":\"#d0bcff\",\"secondary_container\":\"#571bc1\",\"secondary_fixed\":\"#e9ddff\",\"secondary_fixed_dim\":\"#d0bcff\",\"surface\":\"#19120a\",\"surface_bright\":\"#41382e\",\"surface_container\":\"#261e15\",\"surface_container_high\":\"#31281f\",\"surface_container_highest\":\"#3c3329\",\"surface_container_low\":\"#221a12\",\"surface_container_lowest\":\"#140d06\",\"surface_dim\":\"#19120a\",\"surface_tint\":\"#ffb95f\",\"surface_variant\":\"#3c3329\",\"tertiary\":\"#8fd5ff\",\"tertiary_container\":\"#1abdff\",\"tertiary_fixed\":\"#c5e7ff\",\"tertiary_fixed_dim\":\"#7fd0ff\"},\"designMd\":\"---\\nname: BoardForge\\ncolors:\\n  surface: '#19120a'\\n  surface-dim: '#19120a'\\n  surface-bright: '#41382e'\\n  surface-container-lowest: '#140d06'\\n  surface-container-low: '#221a12'\\n  surface-container: '#261e15'\\n  surface-container-high: '#31281f'\\n  surface-container-highest: '#3c3329'\\n  on-surface: '#f0e0d1'\\n  on-surface-variant: '#d8c3ad'\\n  inverse-surface: '#f0e0d1'\\n  inverse-on-surface: '#382f25'\\n  outline: '#a08e7a'\\n  outline-variant: '#534434'\\n  surface-tint: '#ffb95f'\\n  primary: '#ffc174'\\n  on-primary: '#472a00'\\n  primary-container: '#f59e0b'\\n  on-primary-container: '#613b00'\\n  inverse-primary: '#855300'\\n  secondary: '#d0bcff'\\n  on-secondary: '#3c0091'\\n  secondary-container: '#571bc1'\\n  on-secondary-container: '#c4abff'\\n  tertiary: '#8fd5ff'\\n  on-tertiary: '#00344a'\\n  tertiary-container: '#1abdff'\\n  on-tertiary-container: '#004966'\\n  error: '#ffb4ab'\\n  on-error: '#690005'\\n  error-container: '#93000a'\\n  on-error-container: '#ffdad6'\\n  primary-fixed: '#ffddb8'\\n  primary-fixed-dim: '#ffb95f'\\n  on-primary-fixed: '#2a1700'\\n  on-primary-fixed-variant: '#653e00'\\n  secondary-fixed: '#e9ddff'\\n  secondary-fixed-dim: '#d0bcff'\\n  on-secondary-fixed: '#23005c'\\n  on-secondary-fixed-variant: '#5516be'\\n  tertiary-fixed: '#c5e7ff'\\n  tertiary-fixed-dim: '#7fd0ff'\\n  on-tertiary-fixed: '#001e2d'\\n  on-tertiary-fixed-variant: '#004c6a'\\n  background: '#19120a'\\n  on-background: '#f0e0d1'\\n  surface-variant: '#3c3329'\\ntypography:\\n  headline-xl:\\n    fontFamily: DM Sans\\n    fontSize: 40px\\n    fontWeight: '700'\\n    lineHeight: 48px\\n    letterSpacing: -0.02em\\n  headline-lg:\\n    fontFamily: DM Sans\\n    fontSize: 32px\\n    fontWeight: '700'\\n    lineHeight: 40px\\n    letterSpacing: -0.01em\\n  headline-lg-mobile:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '700'\\n    lineHeight: 32px\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 20px\\n    fontWeight: '600'\\n    lineHeight: 28px\\n  body-lg:\\n    fontFamily: DM Sans\\n    fontSize: 18px\\n    fontWeight: '400'\\n    lineHeight: 28px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 16px\\n    fontWeight: '400'\\n    lineHeight: 24px\\n  label-mono:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 14px\\n    fontWeight: '500'\\n    lineHeight: 20px\\n    letterSpacing: 0.02em\\n  caption-mono:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 12px\\n    fontWeight: '400'\\n    lineHeight: 16px\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  base: 4px\\n  p-6: 24px\\n  gutter: 24px\\n  margin: 32px\\n  container-max: 1440px\\n---\\n\\n## Brand & Style\\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\\n\\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \\\"Deep Navy\\\" foundation with \\\"Slate\\\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\\n\\n## Colors\\nThe palette is engineered for visual longevity during extended work sessions. \\n\\n- **Primary (Electric Amber):** Reserved for primary actions, active navigation states, and critical tool focus.\\n- **Secondary (Violet):** Used for secondary collaborative markers, user presence indicators, and advanced logic flows.\\n- **Background (Deep Navy):** A low-light foundation that reduces eye strain and provides a vast sense of \\\"infinite\\\" space.\\n- **Surface (Slate):** Utilized for floating panels, cards, and toolbars, often applied with varying levels of opacity to create hierarchy.\\n- **Functional Colors:** Success (Emerald) and Error (Red) are used sparingly for system feedback and conflict resolution states.\\n\\n## Typography\\nThe typography system prioritizes clarity and technical rigor. \\n\\n**DM Sans** is the workhorse for the UI, providing a friendly yet professional tone for headings and standard interface copy. For technical data, coordinates, and system metrics, **IBM Plex Mono** is employed to give the user a sense of precision and \\\"under-the-hood\\\" control. \\n\\nWhen typesetting in Turkish, ensure the specific characters (ğ, ü, ş, i, ö, ç) maintain consistent x-height with the rest of the string, avoiding any vertical shifts in the line height.\\n\\n## Layout & Spacing\\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\\n\\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\\n- **Responsive Behavior:** \\n    - **Desktop:** 12-columns, 32px margins.\\n    - **Tablet:** 8-columns, 24px margins.\\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \\\"hamburger\\\" drawer.\\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\\n\\n## Elevation & Depth\\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\\n\\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \\\"muddy\\\" appearance.\\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\\n\\n## Shapes\\nThe shape language is modern and approachable without being overly \\\"bubbly.\\\" \\n\\nThe standard radius is **12px (rounded-xl)**, providing a soft outer frame for cards, buttons, and input fields. Technical components, such as sticky note chips or data grid cells, may use the base **4px** or **8px** radius to maintain a sense of structural density. Collision indicators and presence cursors use a combination of circles and sharp-angled tooltips to differentiate \\\"active\\\" system logic from \\\"static\\\" content.\\n\\n## Components\\nConsistent implementation of these components ensures a unified professional experience:\\n\\n- **Buttons:** \\n  - *Primary:* Electric Amber background, black text for high contrast. \\n  - *Ghost:* Transparent with 1px Slate border and white text.\\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \\\"status report\\\" feel.\\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \\\"drop shadow\\\" only when being moved.\\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#f59e0b\",\"overrideSecondaryColor\":\"#8b5cf6\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"28px\"},\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"caption-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"12px\",\"fontWeight\":\"400\",\"lineHeight\":\"16px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"700\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-lg-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"700\",\"lineHeight\":\"32px\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"20px\",\"fontWeight\":\"600\",\"lineHeight\":\"28px\"},\"headline-xl\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"40px\",\"fontWeight\":\"700\",\"lineHeight\":\"48px\",\"letterSpacing\":\"-0.02em\"},\"label-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"500\",\"lineHeight\":\"20px\",\"letterSpacing\":\"0.02em\"}},\"spacing\":{\"base\":\"4px\",\"container-max\":\"1440px\",\"gutter\":\"24px\",\"margin\":\"32px\",\"p-6\":\"24px\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}},{\"screenshot\":{\"name\":\"projects/10770196750479191050/files/3c92883392c84563998c05bd5a58b07a\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/AP1WRLu1dlDNyvELsJU4ToVFtx7F5u-I0DVi3FgVws5mwP8w8XEGHCV5KX6XWQ-erfaXi2L6FvTKtJDv-xtB9AV3D2l4JQbLpWX81RE90jPbOMRtW7NUHp2-t2M_UsHK6pSOt_zAEDNGjYtTBQGy9dJMp2VrIAQXPJL79D0Ytblu7HFZCVj_8TerqTxve7c0juKIJEx_4_4wvdJn8R_shMV_mJA0UmBdqvj2SKO98Cw8ET-GYxRk2K_VTqmbadvI\"},\"htmlCode\":{\"name\":\"projects/10770196750479191050/files/a1890c4dade74b37b9b07f9b7c4ec6d9\",\"downloadUrl\":\"https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzhlYTU2NDNiMGQ4MTQ4YWRiNTA0MjJhMzFjMzYzOGFkEgsSBxCX08aC_BwYAZIBJAoKcHJvamVjdF9pZBIWQhQxMDc3MDE5Njc1MDQ3OTE5MTA1MA&filename=&opi=96797242\",\"mimeType\":\"text/html\"},\"id\":\"6347e2f760514a9a969f72127a941442\",\"generatedBy\":\"figaro_agent\",\"width\":\"2560\",\"height\":\"2048\",\"title\":\"BoardForge - Team & Settings\",\"prompt\":\"PAGE 3 — TEAM & SETTINGS PANEL:\\n- Enterprise user management and billing status.\\n- API key matrices with copy-to-clipboard functionality.\\n- Profile workflows and team settings using grid-cols-12 layout.\\n- Each settings section uses rounded-xl cards with p-6 padding and duration-200 hover transitions.\\n- Turkish labels (Takım, Faturalandırma, API Ayarları).\\n- Deep Navy #0F172A theme with Violet and Amber accents.\",\"name\":\"projects/10770196750479191050/screens/6347e2f760514a9a969f72127a941442\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#f59e0b\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#19120a\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#382f25\",\"inverse_primary\":\"#855300\",\"inverse_surface\":\"#f0e0d1\",\"on_background\":\"#f0e0d1\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#472a00\",\"on_primary_container\":\"#613b00\",\"on_primary_fixed\":\"#2a1700\",\"on_primary_fixed_variant\":\"#653e00\",\"on_secondary\":\"#3c0091\",\"on_secondary_container\":\"#c4abff\",\"on_secondary_fixed\":\"#23005c\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_surface\":\"#f0e0d1\",\"on_surface_variant\":\"#d8c3ad\",\"on_tertiary\":\"#00344a\",\"on_tertiary_container\":\"#004966\",\"on_tertiary_fixed\":\"#001e2d\",\"on_tertiary_fixed_variant\":\"#004c6a\",\"outline\":\"#a08e7a\",\"outline_variant\":\"#534434\",\"primary\":\"#ffc174\",\"primary_container\":\"#f59e0b\",\"primary_fixed\":\"#ffddb8\",\"primary_fixed_dim\":\"#ffb95f\",\"secondary\":\"#d0bcff\",\"secondary_container\":\"#571bc1\",\"secondary_fixed\":\"#e9ddff\",\"secondary_fixed_dim\":\"#d0bcff\",\"surface\":\"#19120a\",\"surface_bright\":\"#41382e\",\"surface_container\":\"#261e15\",\"surface_container_high\":\"#31281f\",\"surface_container_highest\":\"#3c3329\",\"surface_container_low\":\"#221a12\",\"surface_container_lowest\":\"#140d06\",\"surface_dim\":\"#19120a\",\"surface_tint\":\"#ffb95f\",\"surface_variant\":\"#3c3329\",\"tertiary\":\"#8fd5ff\",\"tertiary_container\":\"#1abdff\",\"tertiary_fixed\":\"#c5e7ff\",\"tertiary_fixed_dim\":\"#7fd0ff\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#f59e0b\",\"overrideSecondaryColor\":\"#8b5cf6\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"28px\"},\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"caption-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"12px\",\"fontWeight\":\"400\",\"lineHeight\":\"16px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"700\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-lg-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"700\",\"lineHeight\":\"32px\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"20px\",\"fontWeight\":\"600\",\"lineHeight\":\"28px\"},\"headline-xl\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"40px\",\"fontWeight\":\"700\",\"lineHeight\":\"48px\",\"letterSpacing\":\"-0.02em\"},\"label-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"500\",\"lineHeight\":\"20px\",\"letterSpacing\":\"0.02em\"}},\"spacing\":{\"base\":\"4px\",\"container-max\":\"1440px\",\"gutter\":\"24px\",\"margin\":\"32px\",\"p-6\":\"24px\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"},\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\",\"screenMetadata\":{\"agentType\":\"PRO_AGENT\",\"status\":\"COMPLETE\"},\"designSystem\":{\"name\":\"assets/c2349dbb3e614b50ac8c972f26c806bb\",\"designSystem\":{\"displayName\":\"BoardForge\",\"styleGuidelines\":\"## Brand & Style\\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\\n\\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \\\"Deep Navy\\\" foundation with \\\"Slate\\\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\\n\\n## Layout & Spacing\\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\\n\\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\\n- **Responsive Behavior:** \\n    - **Desktop:** 12-columns, 32px margins.\\n    - **Tablet:** 8-columns, 24px margins.\\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \\\"hamburger\\\" drawer.\\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\\n\\n## Elevation & Depth\\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\\n\\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \\\"muddy\\\" appearance.\\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\\n\\n## Components\\nConsistent implementation of these components ensures a unified professional experience:\\n\\n- **Buttons:** \\n  - *Primary:* Electric Amber background, black text for high contrast. \\n  - *Ghost:* Transparent with 1px Slate border and white text.\\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \\\"status report\\\" feel.\\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \\\"drop shadow\\\" only when being moved.\\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.\",\"theme\":{\"colorMode\":\"DARK\",\"font\":\"DM_SANS\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#f59e0b\",\"headlineFont\":\"DM_SANS\",\"bodyFont\":\"DM_SANS\",\"namedColors\":{\"background\":\"#19120a\",\"error\":\"#ffb4ab\",\"error_container\":\"#93000a\",\"inverse_on_surface\":\"#382f25\",\"inverse_primary\":\"#855300\",\"inverse_surface\":\"#f0e0d1\",\"on_background\":\"#f0e0d1\",\"on_error\":\"#690005\",\"on_error_container\":\"#ffdad6\",\"on_primary\":\"#472a00\",\"on_primary_container\":\"#613b00\",\"on_primary_fixed\":\"#2a1700\",\"on_primary_fixed_variant\":\"#653e00\",\"on_secondary\":\"#3c0091\",\"on_secondary_container\":\"#c4abff\",\"on_secondary_fixed\":\"#23005c\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_surface\":\"#f0e0d1\",\"on_surface_variant\":\"#d8c3ad\",\"on_tertiary\":\"#00344a\",\"on_tertiary_container\":\"#004966\",\"on_tertiary_fixed\":\"#001e2d\",\"on_tertiary_fixed_variant\":\"#004c6a\",\"outline\":\"#a08e7a\",\"outline_variant\":\"#534434\",\"primary\":\"#ffc174\",\"primary_container\":\"#f59e0b\",\"primary_fixed\":\"#ffddb8\",\"primary_fixed_dim\":\"#ffb95f\",\"secondary\":\"#d0bcff\",\"secondary_container\":\"#571bc1\",\"secondary_fixed\":\"#e9ddff\",\"secondary_fixed_dim\":\"#d0bcff\",\"surface\":\"#19120a\",\"surface_bright\":\"#41382e\",\"surface_container\":\"#261e15\",\"surface_container_high\":\"#31281f\",\"surface_container_highest\":\"#3c3329\",\"surface_container_low\":\"#221a12\",\"surface_container_lowest\":\"#140d06\",\"surface_dim\":\"#19120a\",\"surface_tint\":\"#ffb95f\",\"surface_variant\":\"#3c3329\",\"tertiary\":\"#8fd5ff\",\"tertiary_container\":\"#1abdff\",\"tertiary_fixed\":\"#c5e7ff\",\"tertiary_fixed_dim\":\"#7fd0ff\"},\"designMd\":\"---\\nname: BoardForge\\ncolors:\\n  surface: '#19120a'\\n  surface-dim: '#19120a'\\n  surface-bright: '#41382e'\\n  surface-container-lowest: '#140d06'\\n  surface-container-low: '#221a12'\\n  surface-container: '#261e15'\\n  surface-container-high: '#31281f'\\n  surface-container-highest: '#3c3329'\\n  on-surface: '#f0e0d1'\\n  on-surface-variant: '#d8c3ad'\\n  inverse-surface: '#f0e0d1'\\n  inverse-on-surface: '#382f25'\\n  outline: '#a08e7a'\\n  outline-variant: '#534434'\\n  surface-tint: '#ffb95f'\\n  primary: '#ffc174'\\n  on-primary: '#472a00'\\n  primary-container: '#f59e0b'\\n  on-primary-container: '#613b00'\\n  inverse-primary: '#855300'\\n  secondary: '#d0bcff'\\n  on-secondary: '#3c0091'\\n  secondary-container: '#571bc1'\\n  on-secondary-container: '#c4abff'\\n  tertiary: '#8fd5ff'\\n  on-tertiary: '#00344a'\\n  tertiary-container: '#1abdff'\\n  on-tertiary-container: '#004966'\\n  error: '#ffb4ab'\\n  on-error: '#690005'\\n  error-container: '#93000a'\\n  on-error-container: '#ffdad6'\\n  primary-fixed: '#ffddb8'\\n  primary-fixed-dim: '#ffb95f'\\n  on-primary-fixed: '#2a1700'\\n  on-primary-fixed-variant: '#653e00'\\n  secondary-fixed: '#e9ddff'\\n  secondary-fixed-dim: '#d0bcff'\\n  on-secondary-fixed: '#23005c'\\n  on-secondary-fixed-variant: '#5516be'\\n  tertiary-fixed: '#c5e7ff'\\n  tertiary-fixed-dim: '#7fd0ff'\\n  on-tertiary-fixed: '#001e2d'\\n  on-tertiary-fixed-variant: '#004c6a'\\n  background: '#19120a'\\n  on-background: '#f0e0d1'\\n  surface-variant: '#3c3329'\\ntypography:\\n  headline-xl:\\n    fontFamily: DM Sans\\n    fontSize: 40px\\n    fontWeight: '700'\\n    lineHeight: 48px\\n    letterSpacing: -0.02em\\n  headline-lg:\\n    fontFamily: DM Sans\\n    fontSize: 32px\\n    fontWeight: '700'\\n    lineHeight: 40px\\n    letterSpacing: -0.01em\\n  headline-lg-mobile:\\n    fontFamily: DM Sans\\n    fontSize: 24px\\n    fontWeight: '700'\\n    lineHeight: 32px\\n  headline-md:\\n    fontFamily: DM Sans\\n    fontSize: 20px\\n    fontWeight: '600'\\n    lineHeight: 28px\\n  body-lg:\\n    fontFamily: DM Sans\\n    fontSize: 18px\\n    fontWeight: '400'\\n    lineHeight: 28px\\n  body-md:\\n    fontFamily: DM Sans\\n    fontSize: 16px\\n    fontWeight: '400'\\n    lineHeight: 24px\\n  label-mono:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 14px\\n    fontWeight: '500'\\n    lineHeight: 20px\\n    letterSpacing: 0.02em\\n  caption-mono:\\n    fontFamily: IBM Plex Mono\\n    fontSize: 12px\\n    fontWeight: '400'\\n    lineHeight: 16px\\nrounded:\\n  sm: 0.25rem\\n  DEFAULT: 0.5rem\\n  md: 0.75rem\\n  lg: 1rem\\n  xl: 1.5rem\\n  full: 9999px\\nspacing:\\n  base: 4px\\n  p-6: 24px\\n  gutter: 24px\\n  margin: 32px\\n  container-max: 1440px\\n---\\n\\n## Brand & Style\\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\\n\\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \\\"Deep Navy\\\" foundation with \\\"Slate\\\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\\n\\n## Colors\\nThe palette is engineered for visual longevity during extended work sessions. \\n\\n- **Primary (Electric Amber):** Reserved for primary actions, active navigation states, and critical tool focus.\\n- **Secondary (Violet):** Used for secondary collaborative markers, user presence indicators, and advanced logic flows.\\n- **Background (Deep Navy):** A low-light foundation that reduces eye strain and provides a vast sense of \\\"infinite\\\" space.\\n- **Surface (Slate):** Utilized for floating panels, cards, and toolbars, often applied with varying levels of opacity to create hierarchy.\\n- **Functional Colors:** Success (Emerald) and Error (Red) are used sparingly for system feedback and conflict resolution states.\\n\\n## Typography\\nThe typography system prioritizes clarity and technical rigor. \\n\\n**DM Sans** is the workhorse for the UI, providing a friendly yet professional tone for headings and standard interface copy. For technical data, coordinates, and system metrics, **IBM Plex Mono** is employed to give the user a sense of precision and \\\"under-the-hood\\\" control. \\n\\nWhen typesetting in Turkish, ensure the specific characters (ğ, ü, ş, i, ö, ç) maintain consistent x-height with the rest of the string, avoiding any vertical shifts in the line height.\\n\\n## Layout & Spacing\\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\\n\\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\\n- **Responsive Behavior:** \\n    - **Desktop:** 12-columns, 32px margins.\\n    - **Tablet:** 8-columns, 24px margins.\\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \\\"hamburger\\\" drawer.\\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\\n\\n## Elevation & Depth\\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\\n\\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \\\"muddy\\\" appearance.\\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\\n\\n## Shapes\\nThe shape language is modern and approachable without being overly \\\"bubbly.\\\" \\n\\nThe standard radius is **12px (rounded-xl)**, providing a soft outer frame for cards, buttons, and input fields. Technical components, such as sticky note chips or data grid cells, may use the base **4px** or **8px** radius to maintain a sense of structural density. Collision indicators and presence cursors use a combination of circles and sharp-angled tooltips to differentiate \\\"active\\\" system logic from \\\"static\\\" content.\\n\\n## Components\\nConsistent implementation of these components ensures a unified professional experience:\\n\\n- **Buttons:** \\n  - *Primary:* Electric Amber background, black text for high contrast. \\n  - *Ghost:* Transparent with 1px Slate border and white text.\\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \\\"status report\\\" feel.\\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \\\"drop shadow\\\" only when being moved.\\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.\",\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#f59e0b\",\"overrideSecondaryColor\":\"#8b5cf6\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"28px\"},\"body-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"caption-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"12px\",\"fontWeight\":\"400\",\"lineHeight\":\"16px\"},\"headline-lg\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"32px\",\"fontWeight\":\"700\",\"lineHeight\":\"40px\",\"letterSpacing\":\"-0.01em\"},\"headline-lg-mobile\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"24px\",\"fontWeight\":\"700\",\"lineHeight\":\"32px\"},\"headline-md\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"20px\",\"fontWeight\":\"600\",\"lineHeight\":\"28px\"},\"headline-xl\":{\"fontFamily\":\"DM Sans\",\"fontSize\":\"40px\",\"fontWeight\":\"700\",\"lineHeight\":\"48px\",\"letterSpacing\":\"-0.02em\"},\"label-mono\":{\"fontFamily\":\"IBM Plex Mono\",\"fontSize\":\"14px\",\"fontWeight\":\"500\",\"lineHeight\":\"20px\",\"letterSpacing\":\"0.02em\"}},\"spacing\":{\"base\":\"4px\",\"container-max\":\"1440px\",\"gutter\":\"24px\",\"margin\":\"32px\",\"p-6\":\"24px\"},\"headlineFontFamily\":\"Dm Sans\",\"bodyFontFamily\":\"Dm Sans\",\"labelFontFamily\":\"ibmPlexMono\"}},\"version\":\"1\"}}],\"theme\":{}}},{\"text\":\"I've designed the **BoardForge** ecosystem, a Turkish-first, premium dark-themed platform that evolves the Miro operational model for high-performance product teams.\\n\\n### Design Architecture\\n*   **Aesthetic:** A 'Dark-First' premium palette using Deep Navy (#0F172A) as the void, Slate (#1E293B) for glassmorphic surfaces, and Electric Amber (#F59E0B) for functional 'glow' accents. \\n*   **Typography:** Dual-token system with **DM Sans** for interface hierarchy and **IBM Plex Mono** for technical data and metrics, ensuring a crisp, engineering-led feel.\\n*   **Core Mutations:**\\n    *   **Conflict Inbox:** Integrated into the main workspace to track sticky-note collisions and frame violations with amber/violet severity badges.\\n    *   **Convergence Heatmap:** A high-density 12-column grid visualization in the metrics dashboard that tracks brainstorm density and cluster recovery scores.\\n    *   **Enterprise Precision:** Consistent `p-6` padding, `rounded-xl` geometry, and `duration-200` transitions applied across all cards and interactive modules.\\n\\n### Delivered Screens\\n1.  **Main Workspace:** Featuring the infinite canvas, conflict engine, and contextual inspector.\\n2.  **Metrics Dashboard:** A data-heavy view focusing on cluster recovery and convergence analysis.\\n3.  **Team & Settings:** A robust enterprise management panel for users, billing, and API integration.\\n\\nWould you like to explore the **Template Blast Radius** visualization or refine the **Auto-Arrange** rule engine's interface?\"},{\"suggestion\":\"Design the Template Blast Radius radial graph\"},{\"suggestion\":\"Add interactive hover states to the heatmap cells\"},{\"suggestion\":\"Expand the Conflict Inbox with a rule builder modal\"}]}",
+        "type": "text"
+      }
+    ],
+    "structuredContent": {
+      "outputComponents": [
+        {
+          "designSystem": {
+            "designSystem": {
+              "displayName": "BoardForge",
+              "styleGuidelines": "## Brand & Style\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\n\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \"Deep Navy\" foundation with \"Slate\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\n\n## Layout & Spacing\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\n\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\n- **Responsive Behavior:** \n    - **Desktop:** 12-columns, 32px margins.\n    - **Tablet:** 8-columns, 24px margins.\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \"hamburger\" drawer.\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\n\n## Elevation & Depth\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\n\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \"muddy\" appearance.\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\n\n## Components\nConsistent implementation of these components ensures a unified professional experience:\n\n- **Buttons:** \n  - *Primary:* Electric Amber background, black text for high contrast. \n  - *Ghost:* Transparent with 1px Slate border and white text.\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \"status report\" feel.\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \"drop shadow\" only when being moved.\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.",
+              "theme": {
+                "bodyFont": "DM_SANS",
+                "bodyFontFamily": "Dm Sans",
+                "colorMode": "DARK",
+                "colorVariant": "FIDELITY",
+                "customColor": "#f59e0b",
+                "designMd": "---\nname: BoardForge\ncolors:\n  surface: '#19120a'\n  surface-dim: '#19120a'\n  surface-bright: '#41382e'\n  surface-container-lowest: '#140d06'\n  surface-container-low: '#221a12'\n  surface-container: '#261e15'\n  surface-container-high: '#31281f'\n  surface-container-highest: '#3c3329'\n  on-surface: '#f0e0d1'\n  on-surface-variant: '#d8c3ad'\n  inverse-surface: '#f0e0d1'\n  inverse-on-surface: '#382f25'\n  outline: '#a08e7a'\n  outline-variant: '#534434'\n  surface-tint: '#ffb95f'\n  primary: '#ffc174'\n  on-primary: '#472a00'\n  primary-container: '#f59e0b'\n  on-primary-container: '#613b00'\n  inverse-primary: '#855300'\n  secondary: '#d0bcff'\n  on-secondary: '#3c0091'\n  secondary-container: '#571bc1'\n  on-secondary-container: '#c4abff'\n  tertiary: '#8fd5ff'\n  on-tertiary: '#00344a'\n  tertiary-container: '#1abdff'\n  on-tertiary-container: '#004966'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#ffddb8'\n  primary-fixed-dim: '#ffb95f'\n  on-primary-fixed: '#2a1700'\n  on-primary-fixed-variant: '#653e00'\n  secondary-fixed: '#e9ddff'\n  secondary-fixed-dim: '#d0bcff'\n  on-secondary-fixed: '#23005c'\n  on-secondary-fixed-variant: '#5516be'\n  tertiary-fixed: '#c5e7ff'\n  tertiary-fixed-dim: '#7fd0ff'\n  on-tertiary-fixed: '#001e2d'\n  on-tertiary-fixed-variant: '#004c6a'\n  background: '#19120a'\n  on-background: '#f0e0d1'\n  surface-variant: '#3c3329'\ntypography:\n  headline-xl:\n    fontFamily: DM Sans\n    fontSize: 40px\n    fontWeight: '700'\n    lineHeight: 48px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: DM Sans\n    fontSize: 32px\n    fontWeight: '700'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-lg-mobile:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '700'\n    lineHeight: 32px\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n  body-lg:\n    fontFamily: DM Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  label-mono:\n    fontFamily: IBM Plex Mono\n    fontSize: 14px\n    fontWeight: '500'\n    lineHeight: 20px\n    letterSpacing: 0.02em\n  caption-mono:\n    fontFamily: IBM Plex Mono\n    fontSize: 12px\n    fontWeight: '400'\n    lineHeight: 16px\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 4px\n  p-6: 24px\n  gutter: 24px\n  margin: 32px\n  container-max: 1440px\n---\n\n## Brand & Style\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\n\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \"Deep Navy\" foundation with \"Slate\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\n\n## Colors\nThe palette is engineered for visual longevity during extended work sessions. \n\n- **Primary (Electric Amber):** Reserved for primary actions, active navigation states, and critical tool focus.\n- **Secondary (Violet):** Used for secondary collaborative markers, user presence indicators, and advanced logic flows.\n- **Background (Deep Navy):** A low-light foundation that reduces eye strain and provides a vast sense of \"infinite\" space.\n- **Surface (Slate):** Utilized for floating panels, cards, and toolbars, often applied with varying levels of opacity to create hierarchy.\n- **Functional Colors:** Success (Emerald) and Error (Red) are used sparingly for system feedback and conflict resolution states.\n\n## Typography\nThe typography system prioritizes clarity and technical rigor. \n\n**DM Sans** is the workhorse for the UI, providing a friendly yet professional tone for headings and standard interface copy. For technical data, coordinates, and system metrics, **IBM Plex Mono** is employed to give the user a sense of precision and \"under-the-hood\" control. \n\nWhen typesetting in Turkish, ensure the specific characters (ğ, ü, ş, i, ö, ç) maintain consistent x-height with the rest of the string, avoiding any vertical shifts in the line height.\n\n## Layout & Spacing\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\n\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\n- **Responsive Behavior:** \n    - **Desktop:** 12-columns, 32px margins.\n    - **Tablet:** 8-columns, 24px margins.\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \"hamburger\" drawer.\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\n\n## Elevation & Depth\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\n\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \"muddy\" appearance.\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\n\n## Shapes\nThe shape language is modern and approachable without being overly \"bubbly.\" \n\nThe standard radius is **12px (rounded-xl)**, providing a soft outer frame for cards, buttons, and input fields. Technical components, such as sticky note chips or data grid cells, may use the base **4px** or **8px** radius to maintain a sense of structural density. Collision indicators and presence cursors use a combination of circles and sharp-angled tooltips to differentiate \"active\" system logic from \"static\" content.\n\n## Components\nConsistent implementation of these components ensures a unified professional experience:\n\n- **Buttons:** \n  - *Primary:* Electric Amber background, black text for high contrast. \n  - *Ghost:* Transparent with 1px Slate border and white text.\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \"status report\" feel.\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \"drop shadow\" only when being moved.\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.",
+                "font": "DM_SANS",
+                "headlineFont": "DM_SANS",
+                "headlineFontFamily": "Dm Sans",
+                "labelFontFamily": "ibmPlexMono",
+                "namedColors": {
+                  "background": "#19120a",
+                  "error": "#ffb4ab",
+                  "error_container": "#93000a",
+                  "inverse_on_surface": "#382f25",
+                  "inverse_primary": "#855300",
+                  "inverse_surface": "#f0e0d1",
+                  "on_background": "#f0e0d1",
+                  "on_error": "#690005",
+                  "on_error_container": "#ffdad6",
+                  "on_primary": "#472a00",
+                  "on_primary_container": "#613b00",
+                  "on_primary_fixed": "#2a1700",
+                  "on_primary_fixed_variant": "#653e00",
+                  "on_secondary": "#3c0091",
+                  "on_secondary_container": "#c4abff",
+                  "on_secondary_fixed": "#23005c",
+                  "on_secondary_fixed_variant": "#5516be",
+                  "on_surface": "#f0e0d1",
+                  "on_surface_variant": "#d8c3ad",
+                  "on_tertiary": "#00344a",
+                  "on_tertiary_container": "#004966",
+                  "on_tertiary_fixed": "#001e2d",
+                  "on_tertiary_fixed_variant": "#004c6a",
+                  "outline": "#a08e7a",
+                  "outline_variant": "#534434",
+                  "primary": "#ffc174",
+                  "primary_container": "#f59e0b",
+                  "primary_fixed": "#ffddb8",
+                  "primary_fixed_dim": "#ffb95f",
+                  "secondary": "#d0bcff",
+                  "secondary_container": "#571bc1",
+                  "secondary_fixed": "#e9ddff",
+                  "secondary_fixed_dim": "#d0bcff",
+                  "surface": "#19120a",
+                  "surface_bright": "#41382e",
+                  "surface_container": "#261e15",
+                  "surface_container_high": "#31281f",
+                  "surface_container_highest": "#3c3329",
+                  "surface_container_low": "#221a12",
+                  "surface_container_lowest": "#140d06",
+                  "surface_dim": "#19120a",
+                  "surface_tint": "#ffb95f",
+                  "surface_variant": "#3c3329",
+                  "tertiary": "#8fd5ff",
+                  "tertiary_container": "#1abdff",
+                  "tertiary_fixed": "#c5e7ff",
+                  "tertiary_fixed_dim": "#7fd0ff"
+                },
+                "overridePrimaryColor": "#f59e0b",
+                "overrideSecondaryColor": "#8b5cf6",
+                "roundness": "ROUND_EIGHT",
+                "spacing": {
+                  "base": "4px",
+                  "container-max": "1440px",
+                  "gutter": "24px",
+                  "margin": "32px",
+                  "p-6": "24px"
+                },
+                "spacingScale": 2,
+                "typography": {
+                  "body-lg": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "18px",
+                    "fontWeight": "400",
+                    "lineHeight": "28px"
+                  },
+                  "body-md": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px"
+                  },
+                  "caption-mono": {
+                    "fontFamily": "IBM Plex Mono",
+                    "fontSize": "12px",
+                    "fontWeight": "400",
+                    "lineHeight": "16px"
+                  },
+                  "headline-lg": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "32px",
+                    "fontWeight": "700",
+                    "letterSpacing": "-0.01em",
+                    "lineHeight": "40px"
+                  },
+                  "headline-lg-mobile": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "24px",
+                    "fontWeight": "700",
+                    "lineHeight": "32px"
+                  },
+                  "headline-md": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "20px",
+                    "fontWeight": "600",
+                    "lineHeight": "28px"
+                  },
+                  "headline-xl": {
+                    "fontFamily": "DM Sans",
+                    "fontSize": "40px",
+                    "fontWeight": "700",
+                    "letterSpacing": "-0.02em",
+                    "lineHeight": "48px"
+                  },
+                  "label-mono": {
+                    "fontFamily": "IBM Plex Mono",
+                    "fontSize": "14px",
+                    "fontWeight": "500",
+                    "letterSpacing": "0.02em",
+                    "lineHeight": "20px"
+                  }
+                }
+              }
+            },
+            "name": "assets/c2349dbb3e614b50ac8c972f26c806bb",
+            "version": "1"
+          }
+        },
+        {
+          "design": {
+            "screens": [
+              {
+                "designSystem": {
+                  "designSystem": {
+                    "displayName": "BoardForge",
+                    "styleGuidelines": "## Brand & Style\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\n\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \"Deep Navy\" foundation with \"Slate\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\n\n## Layout & Spacing\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\n\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\n- **Responsive Behavior:** \n    - **Desktop:** 12-columns, 32px margins.\n    - **Tablet:** 8-columns, 24px margins.\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \"hamburger\" drawer.\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\n\n## Elevation & Depth\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\n\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \"muddy\" appearance.\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\n\n## Components\nConsistent implementation of these components ensures a unified professional experience:\n\n- **Buttons:** \n  - *Primary:* Electric Amber background, black text for high contrast. \n  - *Ghost:* Transparent with 1px Slate border and white text.\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \"status report\" feel.\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \"drop shadow\" only when being moved.\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.",
+                    "theme": {
+                      "bodyFont": "DM_SANS",
+                      "bodyFontFamily": "Dm Sans",
+                      "colorMode": "DARK",
+                      "colorVariant": "FIDELITY",
+                      "customColor": "#f59e0b",
+                      "designMd": "---\nname: BoardForge\ncolors:\n  surface: '#19120a'\n  surface-dim: '#19120a'\n  surface-bright: '#41382e'\n  surface-container-lowest: '#140d06'\n  surface-container-low: '#221a12'\n  surface-container: '#261e15'\n  surface-container-high: '#31281f'\n  surface-container-highest: '#3c3329'\n  on-surface: '#f0e0d1'\n  on-surface-variant: '#d8c3ad'\n  inverse-surface: '#f0e0d1'\n  inverse-on-surface: '#382f25'\n  outline: '#a08e7a'\n  outline-variant: '#534434'\n  surface-tint: '#ffb95f'\n  primary: '#ffc174'\n  on-primary: '#472a00'\n  primary-container: '#f59e0b'\n  on-primary-container: '#613b00'\n  inverse-primary: '#855300'\n  secondary: '#d0bcff'\n  on-secondary: '#3c0091'\n  secondary-container: '#571bc1'\n  on-secondary-container: '#c4abff'\n  tertiary: '#8fd5ff'\n  on-tertiary: '#00344a'\n  tertiary-container: '#1abdff'\n  on-tertiary-container: '#004966'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#ffddb8'\n  primary-fixed-dim: '#ffb95f'\n  on-primary-fixed: '#2a1700'\n  on-primary-fixed-variant: '#653e00'\n  secondary-fixed: '#e9ddff'\n  secondary-fixed-dim: '#d0bcff'\n  on-secondary-fixed: '#23005c'\n  on-secondary-fixed-variant: '#5516be'\n  tertiary-fixed: '#c5e7ff'\n  tertiary-fixed-dim: '#7fd0ff'\n  on-tertiary-fixed: '#001e2d'\n  on-tertiary-fixed-variant: '#004c6a'\n  background: '#19120a'\n  on-background: '#f0e0d1'\n  surface-variant: '#3c3329'\ntypography:\n  headline-xl:\n    fontFamily: DM Sans\n    fontSize: 40px\n    fontWeight: '700'\n    lineHeight: 48px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: DM Sans\n    fontSize: 32px\n    fontWeight: '700'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-lg-mobile:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '700'\n    lineHeight: 32px\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n  body-lg:\n    fontFamily: DM Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  label-mono:\n    fontFamily: IBM Plex Mono\n    fontSize: 14px\n    fontWeight: '500'\n    lineHeight: 20px\n    letterSpacing: 0.02em\n  caption-mono:\n    fontFamily: IBM Plex Mono\n    fontSize: 12px\n    fontWeight: '400'\n    lineHeight: 16px\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 4px\n  p-6: 24px\n  gutter: 24px\n  margin: 32px\n  container-max: 1440px\n---\n\n## Brand & Style\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\n\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \"Deep Navy\" foundation with \"Slate\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\n\n## Colors\nThe palette is engineered for visual longevity during extended work sessions. \n\n- **Primary (Electric Amber):** Reserved for primary actions, active navigation states, and critical tool focus.\n- **Secondary (Violet):** Used for secondary collaborative markers, user presence indicators, and advanced logic flows.\n- **Background (Deep Navy):** A low-light foundation that reduces eye strain and provides a vast sense of \"infinite\" space.\n- **Surface (Slate):** Utilized for floating panels, cards, and toolbars, often applied with varying levels of opacity to create hierarchy.\n- **Functional Colors:** Success (Emerald) and Error (Red) are used sparingly for system feedback and conflict resolution states.\n\n## Typography\nThe typography system prioritizes clarity and technical rigor. \n\n**DM Sans** is the workhorse for the UI, providing a friendly yet professional tone for headings and standard interface copy. For technical data, coordinates, and system metrics, **IBM Plex Mono** is employed to give the user a sense of precision and \"under-the-hood\" control. \n\nWhen typesetting in Turkish, ensure the specific characters (ğ, ü, ş, i, ö, ç) maintain consistent x-height with the rest of the string, avoiding any vertical shifts in the line height.\n\n## Layout & Spacing\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\n\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\n- **Responsive Behavior:** \n    - **Desktop:** 12-columns, 32px margins.\n    - **Tablet:** 8-columns, 24px margins.\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \"hamburger\" drawer.\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\n\n## Elevation & Depth\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\n\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \"muddy\" appearance.\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\n\n## Shapes\nThe shape language is modern and approachable without being overly \"bubbly.\" \n\nThe standard radius is **12px (rounded-xl)**, providing a soft outer frame for cards, buttons, and input fields. Technical components, such as sticky note chips or data grid cells, may use the base **4px** or **8px** radius to maintain a sense of structural density. Collision indicators and presence cursors use a combination of circles and sharp-angled tooltips to differentiate \"active\" system logic from \"static\" content.\n\n## Components\nConsistent implementation of these components ensures a unified professional experience:\n\n- **Buttons:** \n  - *Primary:* Electric Amber background, black text for high contrast. \n  - *Ghost:* Transparent with 1px Slate border and white text.\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \"status report\" feel.\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \"drop shadow\" only when being moved.\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.",
+                      "font": "DM_SANS",
+                      "headlineFont": "DM_SANS",
+                      "headlineFontFamily": "Dm Sans",
+                      "labelFontFamily": "ibmPlexMono",
+                      "namedColors": {
+                        "background": "#19120a",
+                        "error": "#ffb4ab",
+                        "error_container": "#93000a",
+                        "inverse_on_surface": "#382f25",
+                        "inverse_primary": "#855300",
+                        "inverse_surface": "#f0e0d1",
+                        "on_background": "#f0e0d1",
+                        "on_error": "#690005",
+                        "on_error_container": "#ffdad6",
+                        "on_primary": "#472a00",
+                        "on_primary_container": "#613b00",
+                        "on_primary_fixed": "#2a1700",
+                        "on_primary_fixed_variant": "#653e00",
+                        "on_secondary": "#3c0091",
+                        "on_secondary_container": "#c4abff",
+                        "on_secondary_fixed": "#23005c",
+                        "on_secondary_fixed_variant": "#5516be",
+                        "on_surface": "#f0e0d1",
+                        "on_surface_variant": "#d8c3ad",
+                        "on_tertiary": "#00344a",
+                        "on_tertiary_container": "#004966",
+                        "on_tertiary_fixed": "#001e2d",
+                        "on_tertiary_fixed_variant": "#004c6a",
+                        "outline": "#a08e7a",
+                        "outline_variant": "#534434",
+                        "primary": "#ffc174",
+                        "primary_container": "#f59e0b",
+                        "primary_fixed": "#ffddb8",
+                        "primary_fixed_dim": "#ffb95f",
+                        "secondary": "#d0bcff",
+                        "secondary_container": "#571bc1",
+                        "secondary_fixed": "#e9ddff",
+                        "secondary_fixed_dim": "#d0bcff",
+                        "surface": "#19120a",
+                        "surface_bright": "#41382e",
+                        "surface_container": "#261e15",
+                        "surface_container_high": "#31281f",
+                        "surface_container_highest": "#3c3329",
+                        "surface_container_low": "#221a12",
+                        "surface_container_lowest": "#140d06",
+                        "surface_dim": "#19120a",
+                        "surface_tint": "#ffb95f",
+                        "surface_variant": "#3c3329",
+                        "tertiary": "#8fd5ff",
+                        "tertiary_container": "#1abdff",
+                        "tertiary_fixed": "#c5e7ff",
+                        "tertiary_fixed_dim": "#7fd0ff"
+                      },
+                      "overridePrimaryColor": "#f59e0b",
+                      "overrideSecondaryColor": "#8b5cf6",
+                      "roundness": "ROUND_EIGHT",
+                      "spacing": {
+                        "base": "4px",
+                        "container-max": "1440px",
+                        "gutter": "24px",
+                        "margin": "32px",
+                        "p-6": "24px"
+                      },
+                      "spacingScale": 2,
+                      "typography": {
+                        "body-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "18px",
+                          "fontWeight": "400",
+                          "lineHeight": "28px"
+                        },
+                        "body-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "16px",
+                          "fontWeight": "400",
+                          "lineHeight": "24px"
+                        },
+                        "caption-mono": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "12px",
+                          "fontWeight": "400",
+                          "lineHeight": "16px"
+                        },
+                        "headline-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "32px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.01em",
+                          "lineHeight": "40px"
+                        },
+                        "headline-lg-mobile": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "24px",
+                          "fontWeight": "700",
+                          "lineHeight": "32px"
+                        },
+                        "headline-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "20px",
+                          "fontWeight": "600",
+                          "lineHeight": "28px"
+                        },
+                        "headline-xl": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "40px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.02em",
+                          "lineHeight": "48px"
+                        },
+                        "label-mono": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "14px",
+                          "fontWeight": "500",
+                          "letterSpacing": "0.02em",
+                          "lineHeight": "20px"
+                        }
+                      }
+                    }
+                  },
+                  "name": "assets/c2349dbb3e614b50ac8c972f26c806bb",
+                  "version": "1"
+                },
+                "deviceType": "DESKTOP",
+                "generatedBy": "figaro_agent",
+                "height": "2048",
+                "htmlCode": {
+                  "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sX2Q1YjE2N2UwZjdhZDQ4Y2FhYmM5YWYzNjU5MzE2NzM2EgsSBxCX08aC_BwYAZIBJAoKcHJvamVjdF9pZBIWQhQxMDc3MDE5Njc1MDQ3OTE5MTA1MA&filename=&opi=96797242",
+                  "mimeType": "text/html",
+                  "name": "projects/10770196750479191050/files/ecaa5b03cb6f4f5ba8e23e80537705b9"
+                },
+                "id": "e85dbcb526b84eea983b220558091982",
+                "name": "projects/10770196750479191050/screens/e85dbcb526b84eea983b220558091982",
+                "prompt": "PAGE 1 — MAIN WORKSPACE: \n- Infinite canvas center panel with a dark grid background.\n- Sticky note inspector drawer (Right Sidebar) in slate glassmorphism.\n- Left Sidebar with board navigation and a 'Conflict Inbox' (Çatışma Gelen Kutusu) quick-access widget.\n- Conflict Inbox: List items with overlap severity badges (amber/violet), 'sticky-note collision chips'.\n- 'Auto-Arrange' (Otomatik Düzenle) suggestion panel with p-6 padding and rounded-xl cards.\n- Deep navy #0F172A background with Electric Amber #F59E0B accents on buttons and active states.\n- Turkish UI labels (Çalışma Alanı, Panolar, Ayarlar).",
+                "screenMetadata": {
+                  "agentType": "PRO_AGENT",
+                  "status": "COMPLETE"
+                },
+                "screenType": "DESIGN",
+                "screenshot": {
+                  "downloadUrl": "https://lh3.googleusercontent.com/aida/AP1WRLuqxMBZBk-5JVKPQxrkA-sbDWtCKnJ-VbUFP-h7HodBRM-8inh99PW7gV6qLqCxjw-Ljw6CuV5grblGqG6hPBheLBWdbGeiTerZwcSkivt9y8KE5p2ampTktrxpGOeo_PxRhCAmpfZxdKuk7Et4EuiasIdZGDrH5d2ai7U5Cz2Sdt74XjXsuo0L1X1ZbxCW5eXyZ7f3BUXIY_E-v9UdJOKAvRqeUESa1s7eg52bDrpHzhSL3oGhvC4qsBSd",
+                  "name": "projects/10770196750479191050/files/6af6283989d94c228124d4ea29b37041"
+                },
+                "theme": {
+                  "bodyFont": "DM_SANS",
+                  "bodyFontFamily": "Dm Sans",
+                  "colorMode": "DARK",
+                  "colorVariant": "FIDELITY",
+                  "customColor": "#f59e0b",
+                  "font": "DM_SANS",
+                  "headlineFont": "DM_SANS",
+                  "headlineFontFamily": "Dm Sans",
+                  "labelFontFamily": "ibmPlexMono",
+                  "namedColors": {
+                    "background": "#19120a",
+                    "error": "#ffb4ab",
+                    "error_container": "#93000a",
+                    "inverse_on_surface": "#382f25",
+                    "inverse_primary": "#855300",
+                    "inverse_surface": "#f0e0d1",
+                    "on_background": "#f0e0d1",
+                    "on_error": "#690005",
+                    "on_error_container": "#ffdad6",
+                    "on_primary": "#472a00",
+                    "on_primary_container": "#613b00",
+                    "on_primary_fixed": "#2a1700",
+                    "on_primary_fixed_variant": "#653e00",
+                    "on_secondary": "#3c0091",
+                    "on_secondary_container": "#c4abff",
+                    "on_secondary_fixed": "#23005c",
+                    "on_secondary_fixed_variant": "#5516be",
+                    "on_surface": "#f0e0d1",
+                    "on_surface_variant": "#d8c3ad",
+                    "on_tertiary": "#00344a",
+                    "on_tertiary_container": "#004966",
+                    "on_tertiary_fixed": "#001e2d",
+                    "on_tertiary_fixed_variant": "#004c6a",
+                    "outline": "#a08e7a",
+                    "outline_variant": "#534434",
+                    "primary": "#ffc174",
+                    "primary_container": "#f59e0b",
+                    "primary_fixed": "#ffddb8",
+                    "primary_fixed_dim": "#ffb95f",
+                    "secondary": "#d0bcff",
+                    "secondary_container": "#571bc1",
+                    "secondary_fixed": "#e9ddff",
+                    "secondary_fixed_dim": "#d0bcff",
+                    "surface": "#19120a",
+                    "surface_bright": "#41382e",
+                    "surface_container": "#261e15",
+                    "surface_container_high": "#31281f",
+                    "surface_container_highest": "#3c3329",
+                    "surface_container_low": "#221a12",
+                    "surface_container_lowest": "#140d06",
+                    "surface_dim": "#19120a",
+                    "surface_tint": "#ffb95f",
+                    "surface_variant": "#3c3329",
+                    "tertiary": "#8fd5ff",
+                    "tertiary_container": "#1abdff",
+                    "tertiary_fixed": "#c5e7ff",
+                    "tertiary_fixed_dim": "#7fd0ff"
+                  },
+                  "overridePrimaryColor": "#f59e0b",
+                  "overrideSecondaryColor": "#8b5cf6",
+                  "roundness": "ROUND_EIGHT",
+                  "spacing": {
+                    "base": "4px",
+                    "container-max": "1440px",
+                    "gutter": "24px",
+                    "margin": "32px",
+                    "p-6": "24px"
+                  },
+                  "spacingScale": 2,
+                  "typography": {
+                    "body-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "18px",
+                      "fontWeight": "400",
+                      "lineHeight": "28px"
+                    },
+                    "body-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "16px",
+                      "fontWeight": "400",
+                      "lineHeight": "24px"
+                    },
+                    "caption-mono": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "12px",
+                      "fontWeight": "400",
+                      "lineHeight": "16px"
+                    },
+                    "headline-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "32px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.01em",
+                      "lineHeight": "40px"
+                    },
+                    "headline-lg-mobile": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "24px",
+                      "fontWeight": "700",
+                      "lineHeight": "32px"
+                    },
+                    "headline-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "20px",
+                      "fontWeight": "600",
+                      "lineHeight": "28px"
+                    },
+                    "headline-xl": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "40px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.02em",
+                      "lineHeight": "48px"
+                    },
+                    "label-mono": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "14px",
+                      "fontWeight": "500",
+                      "letterSpacing": "0.02em",
+                      "lineHeight": "20px"
+                    }
+                  }
+                },
+                "title": "BoardForge - Workspace",
+                "width": "2560"
+              },
+              {
+                "designSystem": {
+                  "designSystem": {
+                    "displayName": "BoardForge",
+                    "styleGuidelines": "## Brand & Style\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\n\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \"Deep Navy\" foundation with \"Slate\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\n\n## Layout & Spacing\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\n\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\n- **Responsive Behavior:** \n    - **Desktop:** 12-columns, 32px margins.\n    - **Tablet:** 8-columns, 24px margins.\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \"hamburger\" drawer.\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\n\n## Elevation & Depth\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\n\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \"muddy\" appearance.\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\n\n## Components\nConsistent implementation of these components ensures a unified professional experience:\n\n- **Buttons:** \n  - *Primary:* Electric Amber background, black text for high contrast. \n  - *Ghost:* Transparent with 1px Slate border and white text.\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \"status report\" feel.\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \"drop shadow\" only when being moved.\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.",
+                    "theme": {
+                      "bodyFont": "DM_SANS",
+                      "bodyFontFamily": "Dm Sans",
+                      "colorMode": "DARK",
+                      "colorVariant": "FIDELITY",
+                      "customColor": "#f59e0b",
+                      "designMd": "---\nname: BoardForge\ncolors:\n  surface: '#19120a'\n  surface-dim: '#19120a'\n  surface-bright: '#41382e'\n  surface-container-lowest: '#140d06'\n  surface-container-low: '#221a12'\n  surface-container: '#261e15'\n  surface-container-high: '#31281f'\n  surface-container-highest: '#3c3329'\n  on-surface: '#f0e0d1'\n  on-surface-variant: '#d8c3ad'\n  inverse-surface: '#f0e0d1'\n  inverse-on-surface: '#382f25'\n  outline: '#a08e7a'\n  outline-variant: '#534434'\n  surface-tint: '#ffb95f'\n  primary: '#ffc174'\n  on-primary: '#472a00'\n  primary-container: '#f59e0b'\n  on-primary-container: '#613b00'\n  inverse-primary: '#855300'\n  secondary: '#d0bcff'\n  on-secondary: '#3c0091'\n  secondary-container: '#571bc1'\n  on-secondary-container: '#c4abff'\n  tertiary: '#8fd5ff'\n  on-tertiary: '#00344a'\n  tertiary-container: '#1abdff'\n  on-tertiary-container: '#004966'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#ffddb8'\n  primary-fixed-dim: '#ffb95f'\n  on-primary-fixed: '#2a1700'\n  on-primary-fixed-variant: '#653e00'\n  secondary-fixed: '#e9ddff'\n  secondary-fixed-dim: '#d0bcff'\n  on-secondary-fixed: '#23005c'\n  on-secondary-fixed-variant: '#5516be'\n  tertiary-fixed: '#c5e7ff'\n  tertiary-fixed-dim: '#7fd0ff'\n  on-tertiary-fixed: '#001e2d'\n  on-tertiary-fixed-variant: '#004c6a'\n  background: '#19120a'\n  on-background: '#f0e0d1'\n  surface-variant: '#3c3329'\ntypography:\n  headline-xl:\n    fontFamily: DM Sans\n    fontSize: 40px\n    fontWeight: '700'\n    lineHeight: 48px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: DM Sans\n    fontSize: 32px\n    fontWeight: '700'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-lg-mobile:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '700'\n    lineHeight: 32px\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n  body-lg:\n    fontFamily: DM Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  label-mono:\n    fontFamily: IBM Plex Mono\n    fontSize: 14px\n    fontWeight: '500'\n    lineHeight: 20px\n    letterSpacing: 0.02em\n  caption-mono:\n    fontFamily: IBM Plex Mono\n    fontSize: 12px\n    fontWeight: '400'\n    lineHeight: 16px\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 4px\n  p-6: 24px\n  gutter: 24px\n  margin: 32px\n  container-max: 1440px\n---\n\n## Brand & Style\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\n\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \"Deep Navy\" foundation with \"Slate\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\n\n## Colors\nThe palette is engineered for visual longevity during extended work sessions. \n\n- **Primary (Electric Amber):** Reserved for primary actions, active navigation states, and critical tool focus.\n- **Secondary (Violet):** Used for secondary collaborative markers, user presence indicators, and advanced logic flows.\n- **Background (Deep Navy):** A low-light foundation that reduces eye strain and provides a vast sense of \"infinite\" space.\n- **Surface (Slate):** Utilized for floating panels, cards, and toolbars, often applied with varying levels of opacity to create hierarchy.\n- **Functional Colors:** Success (Emerald) and Error (Red) are used sparingly for system feedback and conflict resolution states.\n\n## Typography\nThe typography system prioritizes clarity and technical rigor. \n\n**DM Sans** is the workhorse for the UI, providing a friendly yet professional tone for headings and standard interface copy. For technical data, coordinates, and system metrics, **IBM Plex Mono** is employed to give the user a sense of precision and \"under-the-hood\" control. \n\nWhen typesetting in Turkish, ensure the specific characters (ğ, ü, ş, i, ö, ç) maintain consistent x-height with the rest of the string, avoiding any vertical shifts in the line height.\n\n## Layout & Spacing\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\n\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\n- **Responsive Behavior:** \n    - **Desktop:** 12-columns, 32px margins.\n    - **Tablet:** 8-columns, 24px margins.\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \"hamburger\" drawer.\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\n\n## Elevation & Depth\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\n\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \"muddy\" appearance.\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\n\n## Shapes\nThe shape language is modern and approachable without being overly \"bubbly.\" \n\nThe standard radius is **12px (rounded-xl)**, providing a soft outer frame for cards, buttons, and input fields. Technical components, such as sticky note chips or data grid cells, may use the base **4px** or **8px** radius to maintain a sense of structural density. Collision indicators and presence cursors use a combination of circles and sharp-angled tooltips to differentiate \"active\" system logic from \"static\" content.\n\n## Components\nConsistent implementation of these components ensures a unified professional experience:\n\n- **Buttons:** \n  - *Primary:* Electric Amber background, black text for high contrast. \n  - *Ghost:* Transparent with 1px Slate border and white text.\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \"status report\" feel.\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \"drop shadow\" only when being moved.\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.",
+                      "font": "DM_SANS",
+                      "headlineFont": "DM_SANS",
+                      "headlineFontFamily": "Dm Sans",
+                      "labelFontFamily": "ibmPlexMono",
+                      "namedColors": {
+                        "background": "#19120a",
+                        "error": "#ffb4ab",
+                        "error_container": "#93000a",
+                        "inverse_on_surface": "#382f25",
+                        "inverse_primary": "#855300",
+                        "inverse_surface": "#f0e0d1",
+                        "on_background": "#f0e0d1",
+                        "on_error": "#690005",
+                        "on_error_container": "#ffdad6",
+                        "on_primary": "#472a00",
+                        "on_primary_container": "#613b00",
+                        "on_primary_fixed": "#2a1700",
+                        "on_primary_fixed_variant": "#653e00",
+                        "on_secondary": "#3c0091",
+                        "on_secondary_container": "#c4abff",
+                        "on_secondary_fixed": "#23005c",
+                        "on_secondary_fixed_variant": "#5516be",
+                        "on_surface": "#f0e0d1",
+                        "on_surface_variant": "#d8c3ad",
+                        "on_tertiary": "#00344a",
+                        "on_tertiary_container": "#004966",
+                        "on_tertiary_fixed": "#001e2d",
+                        "on_tertiary_fixed_variant": "#004c6a",
+                        "outline": "#a08e7a",
+                        "outline_variant": "#534434",
+                        "primary": "#ffc174",
+                        "primary_container": "#f59e0b",
+                        "primary_fixed": "#ffddb8",
+                        "primary_fixed_dim": "#ffb95f",
+                        "secondary": "#d0bcff",
+                        "secondary_container": "#571bc1",
+                        "secondary_fixed": "#e9ddff",
+                        "secondary_fixed_dim": "#d0bcff",
+                        "surface": "#19120a",
+                        "surface_bright": "#41382e",
+                        "surface_container": "#261e15",
+                        "surface_container_high": "#31281f",
+                        "surface_container_highest": "#3c3329",
+                        "surface_container_low": "#221a12",
+                        "surface_container_lowest": "#140d06",
+                        "surface_dim": "#19120a",
+                        "surface_tint": "#ffb95f",
+                        "surface_variant": "#3c3329",
+                        "tertiary": "#8fd5ff",
+                        "tertiary_container": "#1abdff",
+                        "tertiary_fixed": "#c5e7ff",
+                        "tertiary_fixed_dim": "#7fd0ff"
+                      },
+                      "overridePrimaryColor": "#f59e0b",
+                      "overrideSecondaryColor": "#8b5cf6",
+                      "roundness": "ROUND_EIGHT",
+                      "spacing": {
+                        "base": "4px",
+                        "container-max": "1440px",
+                        "gutter": "24px",
+                        "margin": "32px",
+                        "p-6": "24px"
+                      },
+                      "spacingScale": 2,
+                      "typography": {
+                        "body-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "18px",
+                          "fontWeight": "400",
+                          "lineHeight": "28px"
+                        },
+                        "body-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "16px",
+                          "fontWeight": "400",
+                          "lineHeight": "24px"
+                        },
+                        "caption-mono": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "12px",
+                          "fontWeight": "400",
+                          "lineHeight": "16px"
+                        },
+                        "headline-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "32px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.01em",
+                          "lineHeight": "40px"
+                        },
+                        "headline-lg-mobile": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "24px",
+                          "fontWeight": "700",
+                          "lineHeight": "32px"
+                        },
+                        "headline-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "20px",
+                          "fontWeight": "600",
+                          "lineHeight": "28px"
+                        },
+                        "headline-xl": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "40px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.02em",
+                          "lineHeight": "48px"
+                        },
+                        "label-mono": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "14px",
+                          "fontWeight": "500",
+                          "letterSpacing": "0.02em",
+                          "lineHeight": "20px"
+                        }
+                      }
+                    }
+                  },
+                  "name": "assets/c2349dbb3e614b50ac8c972f26c806bb",
+                  "version": "1"
+                },
+                "deviceType": "DESKTOP",
+                "generatedBy": "figaro_agent",
+                "height": "2452",
+                "htmlCode": {
+                  "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzI4Y2JmOWYzNjYwNTQwODc4OTUyNDg2NGZjY2Q5MDE3EgsSBxCX08aC_BwYAZIBJAoKcHJvamVjdF9pZBIWQhQxMDc3MDE5Njc1MDQ3OTE5MTA1MA&filename=&opi=96797242",
+                  "mimeType": "text/html",
+                  "name": "projects/10770196750479191050/files/4a8f6486f44247d09b45c7610eaacfc1"
+                },
+                "id": "186ecdca60f64087984df64bb8b090f7",
+                "name": "projects/10770196750479191050/screens/186ecdca60f64087984df64bb8b090f7",
+                "prompt": "PAGE 2 — METRICS DASHBOARD:\n- High-density 'Brainstorm Convergence Heatmap' (Beyin Fırtınası Yakınsama Isı Haritası).\n- Heatmap grid using grid-cols-12 layout with cells colored from amber to violet based on density.\n- Cluster recovery score (Küme Kurtarma Puanı) charts with IBM Plex Mono data labels.\n- Monetization tier indicators (Starter/Pro/Enterprise) as premium badges.\n- Reporting grids with p-6 padding and rounded-xl cards.\n- Background #0F172A, Surface #1E293B.\n- Turkish labels (Metrikler, Raporlar, Kullanım).",
+                "screenMetadata": {
+                  "agentType": "PRO_AGENT",
+                  "status": "COMPLETE"
+                },
+                "screenType": "DESIGN",
+                "screenshot": {
+                  "downloadUrl": "https://lh3.googleusercontent.com/aida/AP1WRLszBI-i8dRfdiQmuB8iAYcnlNS0LHhIZWg2iNVg_WJJP5JoJ5-3SwK18e1vJy9_ikN_suI5C8ZeNbueyrMZWz0HKCvIVQsi4HcLYR3lmh98_LbHiDBVhzKVWYELK4nXHMDeP6YENbQ7tTX9RoG_2_clW14QxtRjeVPNj3nOGdSc-h2WgaRxgHqDw9bFlpBg2hQDgIr88oQ5shrtRW9KeoKtCYdzb1E1yrqYTc_86F-E7GU3qk9UiQ9zjw7l",
+                  "name": "projects/10770196750479191050/files/d14252ac0bc2421e96c8523ce8137e2c"
+                },
+                "theme": {
+                  "bodyFont": "DM_SANS",
+                  "bodyFontFamily": "Dm Sans",
+                  "colorMode": "DARK",
+                  "colorVariant": "FIDELITY",
+                  "customColor": "#f59e0b",
+                  "font": "DM_SANS",
+                  "headlineFont": "DM_SANS",
+                  "headlineFontFamily": "Dm Sans",
+                  "labelFontFamily": "ibmPlexMono",
+                  "namedColors": {
+                    "background": "#19120a",
+                    "error": "#ffb4ab",
+                    "error_container": "#93000a",
+                    "inverse_on_surface": "#382f25",
+                    "inverse_primary": "#855300",
+                    "inverse_surface": "#f0e0d1",
+                    "on_background": "#f0e0d1",
+                    "on_error": "#690005",
+                    "on_error_container": "#ffdad6",
+                    "on_primary": "#472a00",
+                    "on_primary_container": "#613b00",
+                    "on_primary_fixed": "#2a1700",
+                    "on_primary_fixed_variant": "#653e00",
+                    "on_secondary": "#3c0091",
+                    "on_secondary_container": "#c4abff",
+                    "on_secondary_fixed": "#23005c",
+                    "on_secondary_fixed_variant": "#5516be",
+                    "on_surface": "#f0e0d1",
+                    "on_surface_variant": "#d8c3ad",
+                    "on_tertiary": "#00344a",
+                    "on_tertiary_container": "#004966",
+                    "on_tertiary_fixed": "#001e2d",
+                    "on_tertiary_fixed_variant": "#004c6a",
+                    "outline": "#a08e7a",
+                    "outline_variant": "#534434",
+                    "primary": "#ffc174",
+                    "primary_container": "#f59e0b",
+                    "primary_fixed": "#ffddb8",
+                    "primary_fixed_dim": "#ffb95f",
+                    "secondary": "#d0bcff",
+                    "secondary_container": "#571bc1",
+                    "secondary_fixed": "#e9ddff",
+                    "secondary_fixed_dim": "#d0bcff",
+                    "surface": "#19120a",
+                    "surface_bright": "#41382e",
+                    "surface_container": "#261e15",
+                    "surface_container_high": "#31281f",
+                    "surface_container_highest": "#3c3329",
+                    "surface_container_low": "#221a12",
+                    "surface_container_lowest": "#140d06",
+                    "surface_dim": "#19120a",
+                    "surface_tint": "#ffb95f",
+                    "surface_variant": "#3c3329",
+                    "tertiary": "#8fd5ff",
+                    "tertiary_container": "#1abdff",
+                    "tertiary_fixed": "#c5e7ff",
+                    "tertiary_fixed_dim": "#7fd0ff"
+                  },
+                  "overridePrimaryColor": "#f59e0b",
+                  "overrideSecondaryColor": "#8b5cf6",
+                  "roundness": "ROUND_EIGHT",
+                  "spacing": {
+                    "base": "4px",
+                    "container-max": "1440px",
+                    "gutter": "24px",
+                    "margin": "32px",
+                    "p-6": "24px"
+                  },
+                  "spacingScale": 2,
+                  "typography": {
+                    "body-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "18px",
+                      "fontWeight": "400",
+                      "lineHeight": "28px"
+                    },
+                    "body-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "16px",
+                      "fontWeight": "400",
+                      "lineHeight": "24px"
+                    },
+                    "caption-mono": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "12px",
+                      "fontWeight": "400",
+                      "lineHeight": "16px"
+                    },
+                    "headline-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "32px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.01em",
+                      "lineHeight": "40px"
+                    },
+                    "headline-lg-mobile": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "24px",
+                      "fontWeight": "700",
+                      "lineHeight": "32px"
+                    },
+                    "headline-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "20px",
+                      "fontWeight": "600",
+                      "lineHeight": "28px"
+                    },
+                    "headline-xl": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "40px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.02em",
+                      "lineHeight": "48px"
+                    },
+                    "label-mono": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "14px",
+                      "fontWeight": "500",
+                      "letterSpacing": "0.02em",
+                      "lineHeight": "20px"
+                    }
+                  }
+                },
+                "title": "BoardForge - Metrics Dashboard",
+                "width": "2560"
+              },
+              {
+                "designSystem": {
+                  "designSystem": {
+                    "displayName": "BoardForge",
+                    "styleGuidelines": "## Brand & Style\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\n\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \"Deep Navy\" foundation with \"Slate\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\n\n## Layout & Spacing\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\n\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\n- **Responsive Behavior:** \n    - **Desktop:** 12-columns, 32px margins.\n    - **Tablet:** 8-columns, 24px margins.\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \"hamburger\" drawer.\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\n\n## Elevation & Depth\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\n\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \"muddy\" appearance.\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\n\n## Components\nConsistent implementation of these components ensures a unified professional experience:\n\n- **Buttons:** \n  - *Primary:* Electric Amber background, black text for high contrast. \n  - *Ghost:* Transparent with 1px Slate border and white text.\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \"status report\" feel.\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \"drop shadow\" only when being moved.\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.",
+                    "theme": {
+                      "bodyFont": "DM_SANS",
+                      "bodyFontFamily": "Dm Sans",
+                      "colorMode": "DARK",
+                      "colorVariant": "FIDELITY",
+                      "customColor": "#f59e0b",
+                      "designMd": "---\nname: BoardForge\ncolors:\n  surface: '#19120a'\n  surface-dim: '#19120a'\n  surface-bright: '#41382e'\n  surface-container-lowest: '#140d06'\n  surface-container-low: '#221a12'\n  surface-container: '#261e15'\n  surface-container-high: '#31281f'\n  surface-container-highest: '#3c3329'\n  on-surface: '#f0e0d1'\n  on-surface-variant: '#d8c3ad'\n  inverse-surface: '#f0e0d1'\n  inverse-on-surface: '#382f25'\n  outline: '#a08e7a'\n  outline-variant: '#534434'\n  surface-tint: '#ffb95f'\n  primary: '#ffc174'\n  on-primary: '#472a00'\n  primary-container: '#f59e0b'\n  on-primary-container: '#613b00'\n  inverse-primary: '#855300'\n  secondary: '#d0bcff'\n  on-secondary: '#3c0091'\n  secondary-container: '#571bc1'\n  on-secondary-container: '#c4abff'\n  tertiary: '#8fd5ff'\n  on-tertiary: '#00344a'\n  tertiary-container: '#1abdff'\n  on-tertiary-container: '#004966'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#ffddb8'\n  primary-fixed-dim: '#ffb95f'\n  on-primary-fixed: '#2a1700'\n  on-primary-fixed-variant: '#653e00'\n  secondary-fixed: '#e9ddff'\n  secondary-fixed-dim: '#d0bcff'\n  on-secondary-fixed: '#23005c'\n  on-secondary-fixed-variant: '#5516be'\n  tertiary-fixed: '#c5e7ff'\n  tertiary-fixed-dim: '#7fd0ff'\n  on-tertiary-fixed: '#001e2d'\n  on-tertiary-fixed-variant: '#004c6a'\n  background: '#19120a'\n  on-background: '#f0e0d1'\n  surface-variant: '#3c3329'\ntypography:\n  headline-xl:\n    fontFamily: DM Sans\n    fontSize: 40px\n    fontWeight: '700'\n    lineHeight: 48px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: DM Sans\n    fontSize: 32px\n    fontWeight: '700'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-lg-mobile:\n    fontFamily: DM Sans\n    fontSize: 24px\n    fontWeight: '700'\n    lineHeight: 32px\n  headline-md:\n    fontFamily: DM Sans\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n  body-lg:\n    fontFamily: DM Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: DM Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  label-mono:\n    fontFamily: IBM Plex Mono\n    fontSize: 14px\n    fontWeight: '500'\n    lineHeight: 20px\n    letterSpacing: 0.02em\n  caption-mono:\n    fontFamily: IBM Plex Mono\n    fontSize: 12px\n    fontWeight: '400'\n    lineHeight: 16px\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 4px\n  p-6: 24px\n  gutter: 24px\n  margin: 32px\n  container-max: 1440px\n---\n\n## Brand & Style\nThe design system for this platform centers on the concept of high-performance visual orchestration. It is a premium, dark-first environment tailored for professionals who require a deep-focus workspace for infinite canvas collaboration.\n\nThe style is a sophisticated blend of **Corporate Modern** and **Glassmorphism**. By utilizing a \"Deep Navy\" foundation with \"Slate\" semi-transparent overlays, the UI achieves a sense of immense spatial depth. The aesthetic is technical yet accessible, evoking the precision of a high-end engineering tool while maintaining the fluidity required for creative brainstorming. High-contrast accents in Electric Amber and Violet act as directional cues, slicing through the dark interface to highlight critical paths and collaborative activity.\n\n## Colors\nThe palette is engineered for visual longevity during extended work sessions. \n\n- **Primary (Electric Amber):** Reserved for primary actions, active navigation states, and critical tool focus.\n- **Secondary (Violet):** Used for secondary collaborative markers, user presence indicators, and advanced logic flows.\n- **Background (Deep Navy):** A low-light foundation that reduces eye strain and provides a vast sense of \"infinite\" space.\n- **Surface (Slate):** Utilized for floating panels, cards, and toolbars, often applied with varying levels of opacity to create hierarchy.\n- **Functional Colors:** Success (Emerald) and Error (Red) are used sparingly for system feedback and conflict resolution states.\n\n## Typography\nThe typography system prioritizes clarity and technical rigor. \n\n**DM Sans** is the workhorse for the UI, providing a friendly yet professional tone for headings and standard interface copy. For technical data, coordinates, and system metrics, **IBM Plex Mono** is employed to give the user a sense of precision and \"under-the-hood\" control. \n\nWhen typesetting in Turkish, ensure the specific characters (ğ, ü, ş, i, ö, ç) maintain consistent x-height with the rest of the string, avoiding any vertical shifts in the line height.\n\n## Layout & Spacing\nThe layout relies on a strict 12-column fluid grid for dashboard views, while the infinite canvas itself is unconstrained.\n\n- **Canvas Margins:** Fixed 32px safe zones for floating UI elements.\n- **Gutter System:** 24px (p-6) gutters ensure clear separation of technical data in grid views.\n- **Responsive Behavior:** \n    - **Desktop:** 12-columns, 32px margins.\n    - **Tablet:** 8-columns, 24px margins.\n    - **Mobile:** 4-columns, 16px margins; sidebars collapse into a bottom sheet or \"hamburger\" drawer.\n- **Spacing Rhythm:** All spatial increments are multiples of 4px to maintain a rhythmic, technical alignment.\n\n## Elevation & Depth\nDepth is communicated through **Glassmorphism** and **Tonal Layering** rather than traditional heavy shadows.\n\n- **Level 1 (Canvas):** The base Deep Navy layer (#0F172A).\n- **Level 2 (Floating Panels):** Slate (#1E293B) at 80% opacity with a `backdrop-filter: blur(12px)`. These panels feature a 1px border of `white / 10%` to define edges against the dark background.\n- **Level 3 (Modals/Popovers):** Slate at 95% opacity with a subtle 20px ambient shadow tinted with the background color to prevent a \"muddy\" appearance.\n- **Active States:** Elements being dragged or interacted with on the canvas receive a subtle glow effect using the Electric Amber accent color.\n\n## Shapes\nThe shape language is modern and approachable without being overly \"bubbly.\" \n\nThe standard radius is **12px (rounded-xl)**, providing a soft outer frame for cards, buttons, and input fields. Technical components, such as sticky note chips or data grid cells, may use the base **4px** or **8px** radius to maintain a sense of structural density. Collision indicators and presence cursors use a combination of circles and sharp-angled tooltips to differentiate \"active\" system logic from \"static\" content.\n\n## Components\nConsistent implementation of these components ensures a unified professional experience:\n\n- **Buttons:** \n  - *Primary:* Electric Amber background, black text for high contrast. \n  - *Ghost:* Transparent with 1px Slate border and white text.\n- **Glassmorphism Cards:** Slate background at 80% opacity, 12px corner radius, 1px subtle border. Used for floating tool palettes and property inspectors.\n- **Badges:** Conflict severity badges use a gradient from Electric Amber to Violet. They should be rendered in IBM Plex Mono for a \"status report\" feel.\n- **Sidebar Navigation:** High-contrast vertical bar. Active states use a solid Electric Amber vertical indicator (4px width) on the left edge of the menu item.\n- **Sticky Note Chips:** Highly saturated versions of the palette (Amber, Violet, Emerald) with 8px corner radius. They should include a subtle \"drop shadow\" only when being moved.\n- **Collision Indicators:** When elements overlap illegally, a 2px dashed stroke in Violet appears around the bounding box of the affected items.\n- **Input Fields:** Darker Slate background, 12px radius, with a 2px Electric Amber border focus state.",
+                      "font": "DM_SANS",
+                      "headlineFont": "DM_SANS",
+                      "headlineFontFamily": "Dm Sans",
+                      "labelFontFamily": "ibmPlexMono",
+                      "namedColors": {
+                        "background": "#19120a",
+                        "error": "#ffb4ab",
+                        "error_container": "#93000a",
+                        "inverse_on_surface": "#382f25",
+                        "inverse_primary": "#855300",
+                        "inverse_surface": "#f0e0d1",
+                        "on_background": "#f0e0d1",
+                        "on_error": "#690005",
+                        "on_error_container": "#ffdad6",
+                        "on_primary": "#472a00",
+                        "on_primary_container": "#613b00",
+                        "on_primary_fixed": "#2a1700",
+                        "on_primary_fixed_variant": "#653e00",
+                        "on_secondary": "#3c0091",
+                        "on_secondary_container": "#c4abff",
+                        "on_secondary_fixed": "#23005c",
+                        "on_secondary_fixed_variant": "#5516be",
+                        "on_surface": "#f0e0d1",
+                        "on_surface_variant": "#d8c3ad",
+                        "on_tertiary": "#00344a",
+                        "on_tertiary_container": "#004966",
+                        "on_tertiary_fixed": "#001e2d",
+                        "on_tertiary_fixed_variant": "#004c6a",
+                        "outline": "#a08e7a",
+                        "outline_variant": "#534434",
+                        "primary": "#ffc174",
+                        "primary_container": "#f59e0b",
+                        "primary_fixed": "#ffddb8",
+                        "primary_fixed_dim": "#ffb95f",
+                        "secondary": "#d0bcff",
+                        "secondary_container": "#571bc1",
+                        "secondary_fixed": "#e9ddff",
+                        "secondary_fixed_dim": "#d0bcff",
+                        "surface": "#19120a",
+                        "surface_bright": "#41382e",
+                        "surface_container": "#261e15",
+                        "surface_container_high": "#31281f",
+                        "surface_container_highest": "#3c3329",
+                        "surface_container_low": "#221a12",
+                        "surface_container_lowest": "#140d06",
+                        "surface_dim": "#19120a",
+                        "surface_tint": "#ffb95f",
+                        "surface_variant": "#3c3329",
+                        "tertiary": "#8fd5ff",
+                        "tertiary_container": "#1abdff",
+                        "tertiary_fixed": "#c5e7ff",
+                        "tertiary_fixed_dim": "#7fd0ff"
+                      },
+                      "overridePrimaryColor": "#f59e0b",
+                      "overrideSecondaryColor": "#8b5cf6",
+                      "roundness": "ROUND_EIGHT",
+                      "spacing": {
+                        "base": "4px",
+                        "container-max": "1440px",
+                        "gutter": "24px",
+                        "margin": "32px",
+                        "p-6": "24px"
+                      },
+                      "spacingScale": 2,
+                      "typography": {
+                        "body-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "18px",
+                          "fontWeight": "400",
+                          "lineHeight": "28px"
+                        },
+                        "body-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "16px",
+                          "fontWeight": "400",
+                          "lineHeight": "24px"
+                        },
+                        "caption-mono": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "12px",
+                          "fontWeight": "400",
+                          "lineHeight": "16px"
+                        },
+                        "headline-lg": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "32px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.01em",
+                          "lineHeight": "40px"
+                        },
+                        "headline-lg-mobile": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "24px",
+                          "fontWeight": "700",
+                          "lineHeight": "32px"
+                        },
+                        "headline-md": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "20px",
+                          "fontWeight": "600",
+                          "lineHeight": "28px"
+                        },
+                        "headline-xl": {
+                          "fontFamily": "DM Sans",
+                          "fontSize": "40px",
+                          "fontWeight": "700",
+                          "letterSpacing": "-0.02em",
+                          "lineHeight": "48px"
+                        },
+                        "label-mono": {
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": "14px",
+                          "fontWeight": "500",
+                          "letterSpacing": "0.02em",
+                          "lineHeight": "20px"
+                        }
+                      }
+                    }
+                  },
+                  "name": "assets/c2349dbb3e614b50ac8c972f26c806bb",
+                  "version": "1"
+                },
+                "deviceType": "DESKTOP",
+                "generatedBy": "figaro_agent",
+                "height": "2048",
+                "htmlCode": {
+                  "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ8Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpbCiVodG1sXzhlYTU2NDNiMGQ4MTQ4YWRiNTA0MjJhMzFjMzYzOGFkEgsSBxCX08aC_BwYAZIBJAoKcHJvamVjdF9pZBIWQhQxMDc3MDE5Njc1MDQ3OTE5MTA1MA&filename=&opi=96797242",
+                  "mimeType": "text/html",
+                  "name": "projects/10770196750479191050/files/a1890c4dade74b37b9b07f9b7c4ec6d9"
+                },
+                "id": "6347e2f760514a9a969f72127a941442",
+                "name": "projects/10770196750479191050/screens/6347e2f760514a9a969f72127a941442",
+                "prompt": "PAGE 3 — TEAM & SETTINGS PANEL:\n- Enterprise user management and billing status.\n- API key matrices with copy-to-clipboard functionality.\n- Profile workflows and team settings using grid-cols-12 layout.\n- Each settings section uses rounded-xl cards with p-6 padding and duration-200 hover transitions.\n- Turkish labels (Takım, Faturalandırma, API Ayarları).\n- Deep Navy #0F172A theme with Violet and Amber accents.",
+                "screenMetadata": {
+                  "agentType": "PRO_AGENT",
+                  "status": "COMPLETE"
+                },
+                "screenType": "DESIGN",
+                "screenshot": {
+                  "downloadUrl": "https://lh3.googleusercontent.com/aida/AP1WRLu1dlDNyvELsJU4ToVFtx7F5u-I0DVi3FgVws5mwP8w8XEGHCV5KX6XWQ-erfaXi2L6FvTKtJDv-xtB9AV3D2l4JQbLpWX81RE90jPbOMRtW7NUHp2-t2M_UsHK6pSOt_zAEDNGjYtTBQGy9dJMp2VrIAQXPJL79D0Ytblu7HFZCVj_8TerqTxve7c0juKIJEx_4_4wvdJn8R_shMV_mJA0UmBdqvj2SKO98Cw8ET-GYxRk2K_VTqmbadvI",
+                  "name": "projects/10770196750479191050/files/3c92883392c84563998c05bd5a58b07a"
+                },
+                "theme": {
+                  "bodyFont": "DM_SANS",
+                  "bodyFontFamily": "Dm Sans",
+                  "colorMode": "DARK",
+                  "colorVariant": "FIDELITY",
+                  "customColor": "#f59e0b",
+                  "font": "DM_SANS",
+                  "headlineFont": "DM_SANS",
+                  "headlineFontFamily": "Dm Sans",
+                  "labelFontFamily": "ibmPlexMono",
+                  "namedColors": {
+                    "background": "#19120a",
+                    "error": "#ffb4ab",
+                    "error_container": "#93000a",
+                    "inverse_on_surface": "#382f25",
+                    "inverse_primary": "#855300",
+                    "inverse_surface": "#f0e0d1",
+                    "on_background": "#f0e0d1",
+                    "on_error": "#690005",
+                    "on_error_container": "#ffdad6",
+                    "on_primary": "#472a00",
+                    "on_primary_container": "#613b00",
+                    "on_primary_fixed": "#2a1700",
+                    "on_primary_fixed_variant": "#653e00",
+                    "on_secondary": "#3c0091",
+                    "on_secondary_container": "#c4abff",
+                    "on_secondary_fixed": "#23005c",
+                    "on_secondary_fixed_variant": "#5516be",
+                    "on_surface": "#f0e0d1",
+                    "on_surface_variant": "#d8c3ad",
+                    "on_tertiary": "#00344a",
+                    "on_tertiary_container": "#004966",
+                    "on_tertiary_fixed": "#001e2d",
+                    "on_tertiary_fixed_variant": "#004c6a",
+                    "outline": "#a08e7a",
+                    "outline_variant": "#534434",
+                    "primary": "#ffc174",
+                    "primary_container": "#f59e0b",
+                    "primary_fixed": "#ffddb8",
+                    "primary_fixed_dim": "#ffb95f",
+                    "secondary": "#d0bcff",
+                    "secondary_container": "#571bc1",
+                    "secondary_fixed": "#e9ddff",
+                    "secondary_fixed_dim": "#d0bcff",
+                    "surface": "#19120a",
+                    "surface_bright": "#41382e",
+                    "surface_container": "#261e15",
+                    "surface_container_high": "#31281f",
+                    "surface_container_highest": "#3c3329",
+                    "surface_container_low": "#221a12",
+                    "surface_container_lowest": "#140d06",
+                    "surface_dim": "#19120a",
+                    "surface_tint": "#ffb95f",
+                    "surface_variant": "#3c3329",
+                    "tertiary": "#8fd5ff",
+                    "tertiary_container": "#1abdff",
+                    "tertiary_fixed": "#c5e7ff",
+                    "tertiary_fixed_dim": "#7fd0ff"
+                  },
+                  "overridePrimaryColor": "#f59e0b",
+                  "overrideSecondaryColor": "#8b5cf6",
+                  "roundness": "ROUND_EIGHT",
+                  "spacing": {
+                    "base": "4px",
+                    "container-max": "1440px",
+                    "gutter": "24px",
+                    "margin": "32px",
+                    "p-6": "24px"
+                  },
+                  "spacingScale": 2,
+                  "typography": {
+                    "body-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "18px",
+                      "fontWeight": "400",
+                      "lineHeight": "28px"
+                    },
+                    "body-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "16px",
+                      "fontWeight": "400",
+                      "lineHeight": "24px"
+                    },
+                    "caption-mono": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "12px",
+                      "fontWeight": "400",
+                      "lineHeight": "16px"
+                    },
+                    "headline-lg": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "32px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.01em",
+                      "lineHeight": "40px"
+                    },
+                    "headline-lg-mobile": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "24px",
+                      "fontWeight": "700",
+                      "lineHeight": "32px"
+                    },
+                    "headline-md": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "20px",
+                      "fontWeight": "600",
+                      "lineHeight": "28px"
+                    },
+                    "headline-xl": {
+                      "fontFamily": "DM Sans",
+                      "fontSize": "40px",
+                      "fontWeight": "700",
+                      "letterSpacing": "-0.02em",
+                      "lineHeight": "48px"
+                    },
+                    "label-mono": {
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": "14px",
+                      "fontWeight": "500",
+                      "letterSpacing": "0.02em",
+                      "lineHeight": "20px"
+                    }
+                  }
+                },
+                "title": "BoardForge - Team & Settings",
+                "width": "2560"
+              }
+            ],
+            "theme": {}
+          }
+        },
+        {
+          "text": "I've designed the **BoardForge** ecosystem, a Turkish-first, premium dark-themed platform that evolves the Miro operational model for high-performance product teams.\n\n### Design Architecture\n*   **Aesthetic:** A 'Dark-First' premium palette using Deep Navy (#0F172A) as the void, Slate (#1E293B) for glassmorphic surfaces, and Electric Amber (#F59E0B) for functional 'glow' accents. \n*   **Typography:** Dual-token system with **DM Sans** for interface hierarchy and **IBM Plex Mono** for technical data and metrics, ensuring a crisp, engineering-led feel.\n*   **Core Mutations:**\n    *   **Conflict Inbox:** Integrated into the main workspace to track sticky-note collisions and frame violations with amber/violet severity badges.\n    *   **Convergence Heatmap:** A high-density 12-column grid visualization in the metrics dashboard that tracks brainstorm density and cluster recovery scores.\n    *   **Enterprise Precision:** Consistent `p-6` padding, `rounded-xl` geometry, and `duration-200` transitions applied across all cards and interactive modules.\n\n### Delivered Screens\n1.  **Main Workspace:** Featuring the infinite canvas, conflict engine, and contextual inspector.\n2.  **Metrics Dashboard:** A data-heavy view focusing on cluster recovery and convergence analysis.\n3.  **Team & Settings:** A robust enterprise management panel for users, billing, and API integration.\n\nWould you like to explore the **Template Blast Radius** visualization or refine the **Auto-Arrange** rule engine's interface?"
+        },
+        {
+          "suggestion": "Design the Template Blast Radius radial graph"
+        },
+        {
+          "suggestion": "Add interactive hover states to the heatmap cells"
+        },
+        {
+          "suggestion": "Expand the Conflict Inbox with a rule builder modal"
+        }
+      ],
+      "projectId": "10770196750479191050",
+      "sessionId": "14911033295670936139"
+    }
+  }
+}
